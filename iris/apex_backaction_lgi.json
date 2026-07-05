@@ -1,0 +1,70 @@
+{
+  "artifact": "APEX_backaction_lgi",
+  "delta": 1.0471975511965976,
+  "p": 0.06,
+  "nsteps": 8,
+  "steps": 4000,
+  "B": 64,
+  "smoke": false,
+  "inverse_channel_fidelity": 0.866541612451046,
+  "k3_quantum": 1.500000447232258,
+  "k3_quantum_info": {
+    "times": [
+      5,
+      6,
+      7
+    ],
+    "gap": 1,
+    "C": [
+      0.4999994919831618,
+      0.49999976421788683,
+      -0.5000011910312092
+    ]
+  },
+  "k3_ablated_dephased": 0.7500000364518924,
+  "k3_ablated_info": {
+    "times": [
+      0,
+      1,
+      2
+    ],
+    "gap": 1,
+    "C": [
+      0.49999976421737324,
+      0.5000000364518299,
+      0.24999976421731068
+    ]
+  },
+  "k3_classical_baseline": 0.9999954703926002,
+  "k3_classical_info": {
+    "times": [
+      6,
+      7,
+      8
+    ],
+    "gap": 1,
+    "C": [
+      0.9978714536018757,
+      0.9978714547206601,
+      0.9957474379299356
+    ]
+  },
+  "k3_analytic_ideal_reference": 1.499997905969908,
+  "macrorealist_bound": 1.0,
+  "luders_ceiling": 1.5,
+  "nsit2_quantum": 0.4330126127802677,
+  "nsit2_dephased": 0.0,
+  "nsit2_classical": 0.0,
+  "gate": {
+    "B1_quantum_violates": true,
+    "B2_ablation_kills": true,
+    "B3_classical_bounded": true,
+    "B4_backaction_isolated": true
+  },
+  "PASS": true,
+  "KILL": false,
+  "verdict": "PASS_learned_chain_has_quantum_backaction",
+  "clumsiness_closure": "LGI K3 alone is contestable via the clumsiness loophole (a macrorealist blames classical apparatus disturbance). Two closures: (i) the measurement here is an IDEAL Lueders projective measurement, for which the same two-time correlators are obtainable by an ideal NEGATIVE measurement (system never interacts with the apparatus in the inferred branch) -> the violation is not attributable to measurement clumsiness; (ii) NSIT_2 directly measures the disturbance: it is exactly 0 for any non-invasive/classical-autoregressive process and >0 here only via coherence collapse.",
+  "scope": "HONEST scope (per adversarial review): NOT a new generative principle. The forward is a known R_y(delta)+depolarizing map and the tied reverse is trained to invert it, so the LGI value tracks the textbook precessing-qubit bound. The earned claim is narrow: a LEARNED quantum reverse-diffusion channel exhibits genuine measurement back-action (K3>1 AND NSIT>0) that a capacity-matched classical/coherence-removed generative chain provably cannot. Next step (cf. step-1 -> non-oracular): records-only training + held-out temporal/order statistics not hand-designed as the LGI optimum. Near prior art: Gili et al. arXiv:2312.03862 (sequential generative quantum model w/ non-commuting measurements); Bowles et al. arXiv:2302.01365 (contextuality as QML bias); no exact \"LGI-certified learned quantum diffusion\" predecessor found.",
+  "note": "step-2 measurement back-action: a LEARNED quantum reverse-diffusion channel (tied Stinespring, trained to invert a rotating depolarizing forward over broad inputs) violates the Leggett-Garg macrorealist bound K3<=1 via ideal projective intermediate sigma_z measurements AND shows NSIT_2>0 (the measurement disturbs the later state); the coherence-removed (dephased) dynamics and a capacity-matched classical population-only generative chain give K3<=1 and NSIT~0. Temporal analog of step-1 Mermin and keystone Thm C (LGI = no common temporal macrorealist experiment). Q=sigma_z fixed; no refit."
+}

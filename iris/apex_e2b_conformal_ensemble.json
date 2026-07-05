@@ -1,0 +1,32 @@
+{
+  "artifact": "APEX_e2b_conformal_ensemble",
+  "n_test_worlds": 150,
+  "answer_radius": 0.5,
+  "aurc_aleatoric": 0.24709184786592606,
+  "aurc_ensemble": 0.27785520232009064,
+  "aurc_random_noskill": 0.4723556152789452,
+  "aurc_ratio_ens_over_alea": 1.1245016973237296,
+  "robustness_ratios_4seeds": [
+    1.12,
+    1.1,
+    1.15,
+    1.15
+  ],
+  "aurc_common_errors": {
+    "aleatoric_sigma": 0.24814236054229635,
+    "ensemble_sigma": 0.27785520232009064
+  },
+  "selective_err_aleatoric": {
+    "0.3": 0.05432098765432099,
+    "0.5": 0.0874074074074074,
+    "0.7": 0.196929592376919
+  },
+  "selective_err_ensemble": {
+    "0.3": 0.0691358024691358,
+    "0.5": 0.10444444444444445,
+    "0.7": 0.21492853361566966
+  },
+  "aleatoric_edge_robust_and_conformal_unfixable": true,
+  "magnitude": "modest (~13%)",
+  "verdict": "CRITIC #2 MECHANISM REFUTED, aleatoric (modestly) load-bearing: the aleatoric sigma_hat ranks per-instance errors RELIABLY better than ensemble disagreement (AURC 0.2471 vs 0.2779, ratio 1.12; robust across 4 seeds, ratios [1.12, 1.1, 1.15, 1.15], aleatoric wins every time; selective error lower at every coverage). AURC is conformal-INVARIANT, so the ensemble's deficit is NOT just absolute under-dispersion a conformal rescale could fix \u2014 it ranks errors worse, period. So critic #2's 'conformal fixes it -> aleatoric not needed' is wrong: the aleatoric world-model has a genuine conformal-unfixable advantage. Magnitude is MODEST (~13%), so 'uniquely needed' would overstate; the honest claim is 'aleatoric is reliably better and conformal cannot match it'."
+}

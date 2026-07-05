@@ -1,0 +1,70 @@
+{
+  "artifact": "causal_depth_scaling",
+  "eps": [
+    0.001,
+    0.0017782794100389228,
+    0.0031622776601683794,
+    0.005623413251903491,
+    0.01,
+    0.01778279410038923,
+    0.03162277660168379,
+    0.056234132519034905,
+    0.09999999999999999
+  ],
+  "depth1_dy": [
+    0.001,
+    0.0017782794100389228,
+    0.0031622776601683794,
+    0.005623413251903491,
+    0.01,
+    0.01778279410038923,
+    0.03162277660168379,
+    0.056234132519034905,
+    0.09999999999999998
+  ],
+  "depth2_dy": [
+    1e-06,
+    3.162277660168379e-06,
+    1e-05,
+    3.1622776601683795e-05,
+    0.0001,
+    0.000316227766016838,
+    0.0009999999999999998,
+    0.003162277660168379,
+    0.009999999999999995
+  ],
+  "depth2_reversed_dy": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "depth2_broken_dy": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "slope_depth1": 1.0000000000000004,
+  "slope_depth2": 2.000000000000001,
+  "reversed_over_forward": 0.0,
+  "broken_over_forward": 0.0,
+  "gate": {
+    "S1_depth1_slope1": true,
+    "S2_depth2_slope2": true,
+    "S3_order_sensitive": true,
+    "S4_causal_break_kills": true
+  },
+  "CONFIRM": true,
+  "note": "Sharp quantitative IFG law: a hidden difference of causal depth ell first appears as Delta Y ~ eps^ell under interventions. depth-1 -> slope 1, depth-2 (commutator/word) -> slope 2; reversed order gives 0 (R(AB)!=R(BA)); a causal break (intermediate projection) kills the depth-2 effect. Makes \"causal depth\" a measurable exponent, not a rank artifact. Exact 3D toy, no neural nets."
+}

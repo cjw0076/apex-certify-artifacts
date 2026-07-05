@@ -1,0 +1,125 @@
+{
+  "artifact": "APEX_backaction_nonoracular",
+  "delta": 1.0471975511965976,
+  "p": 0.06,
+  "nsteps": 8,
+  "steps": 3000,
+  "smoke": false,
+  "shots": [
+    200,
+    2000,
+    20000
+  ],
+  "results": {
+    "informative": {
+      "200": {
+        "k3": 1.499977582628459,
+        "nsit2": 0.43295112045461953,
+        "info": {
+          "times": [
+            5,
+            6,
+            7
+          ],
+          "gap": 1,
+          "C": [
+            0.5001609713765015,
+            0.5001614188962757,
+            -0.49965519235568157
+          ]
+        }
+      },
+      "2000": {
+        "k3": 1.4999950921296248,
+        "nsit2": 0.4333920258851123,
+        "info": {
+          "times": [
+            5,
+            6,
+            7
+          ],
+          "gap": 1,
+          "C": [
+            0.49860554493486964,
+            0.4986058325025487,
+            -0.5027837146922065
+          ]
+        }
+      },
+      "20000": {
+        "k3": 1.4999995909795856,
+        "nsit2": 0.21633943187723276,
+        "info": {
+          "times": [
+            3,
+            4,
+            5
+          ],
+          "gap": 1,
+          "C": [
+            0.49989547766855874,
+            0.4998955548732974,
+            -0.5002085584377293
+          ]
+        }
+      }
+    },
+    "deficient": {
+      "200": {
+        "k3": 0.750948504408756,
+        "nsit2": 0.00018369703303056095,
+        "info": {
+          "times": [
+            1,
+            2,
+            3
+          ],
+          "gap": 1,
+          "C": [
+            0.5005904066049445,
+            0.5005903401541325,
+            0.25023224235032093
+          ]
+        }
+      },
+      "2000": {
+        "k3": 0.7493602481850834,
+        "nsit2": 2.6328558675126068e-05,
+        "info": {
+          "times": [
+            0,
+            1,
+            2
+          ],
+          "gap": 1,
+          "C": [
+            0.49950330491465367,
+            0.49950347828599423,
+            0.24964653501556455
+          ]
+        }
+      },
+      "20000": {
+        "k3": 0.7478458792525652,
+        "nsit2": 0.00015929779413170753,
+        "info": {
+          "times": [
+            0,
+            1,
+            2
+          ],
+          "gap": 1,
+          "C": [
+            0.4979674575917479,
+            0.4979675078434592,
+            0.24808908618264194
+          ]
+        }
+      }
+    }
+  },
+  "T1_informative_learns_backaction": true,
+  "T2_deficient_abstains": true,
+  "verdict": "CONFIRM_records_only_backaction_tracks_modality",
+  "note": "NON-ORACULAR temporal back-action: reverse trained ONLY from finite Born RECORDS (counts) in a measurement modality, no oracle density / no analytic forward. T1: tomographically-complete {X,Y,Z} records -> back-action LEARNED FROM RECORDS (K3>1,NSIT>0), answering the \"learned inverts a known rotation\" objection. T2: Z-only population records (coherence in ker I_M) -> cannot infer rotation -> correctly abstains (K3<=1,NSIT~0). Back-action capability tracks experiment deficiency = keystone Theorem A, temporal instance."
+}

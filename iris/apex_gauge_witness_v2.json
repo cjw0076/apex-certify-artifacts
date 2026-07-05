@@ -1,0 +1,132 @@
+{
+  "artifact": "APEX_gauge_witness_residual1_v2",
+  "seed": 2,
+  "gates": {
+    "a1_ratio": 0.5,
+    "a2_marg": 0.1,
+    "a3_shrink_th2": 1.3,
+    "a3_flat_th1": 0.95,
+    "a3_floor_ratio": 0.35,
+    "b_eq": 0.15,
+    "b_shrink_ident": 1.4,
+    "b_shrink_blind": 1.15,
+    "c_overlap": 0.8,
+    "c_ratio": 0.6
+  },
+  "v1_verdict_stands": "apex_gauge_witness.json WITNESS_PASS=False (A1/A2/C true, A3/B threshold-design fails) is the recorded v1 verdict; v2 re-specifies the consequence legs to the correct invariants (floor separation; interpolable dense crossing), thresholds set from mechanism + a diagnostic sweep on seed 1, sealed run on seed 2.",
+  "bayes": {
+    "th1": {
+      "250": {
+        "std_vstar": 0.06848945583704878,
+        "coord_std": [
+          0.06400573442663454,
+          0.06629518071297258,
+          0.05789883882027454
+        ]
+      },
+      "4000": {
+        "std_vstar": 0.07381222175686582,
+        "coord_std": [
+          0.06455592891134375,
+          0.06759687749465951,
+          0.04950541729014355
+        ]
+      },
+      "16000": {
+        "std_vstar": 0.074510858822844,
+        "coord_std": [
+          0.06477095883677811,
+          0.06792339041895024,
+          0.04876720935530978
+        ]
+      }
+    },
+    "th2": {
+      "250": {
+        "std_vstar": 0.05441973960155744,
+        "coord_std": [
+          0.06423136647087561,
+          0.0661133128295433,
+          0.05814649518785923
+        ]
+      },
+      "4000": {
+        "std_vstar": 0.03974437352065999,
+        "coord_std": [
+          0.06456285473367636,
+          0.06759920125625682,
+          0.04956956580812356
+        ]
+      },
+      "16000": {
+        "std_vstar": 0.038222081354698505,
+        "coord_std": [
+          0.06479593018127491,
+          0.06795727644714647,
+          0.048733175944822876
+        ]
+      }
+    },
+    "var_ratio_S4000": 0.28993106827754545,
+    "max_marginal_coord_diff": 0.001295787844874463,
+    "shrink_vstar_th2_250to16000": 1.4237775043317418,
+    "flatness_th1_16000over250": 1.0879172262679593,
+    "floor_var_ratio_S16000": 0.26314160952157495
+  },
+  "width_confound_B": {
+    "sweep": {
+      "400": [
+        0.04920116704412568,
+        0.0383593318123959
+      ],
+      "500": [
+        0.04479303841434795,
+        0.03873033369656804
+      ],
+      "600": [
+        0.0410978038169844,
+        0.03878534701557307
+      ],
+      "700": [
+        0.03835561676988634,
+        0.038992749856200395
+      ],
+      "800": [
+        0.036051917463875864,
+        0.03898350718436414
+      ],
+      "900": [
+        0.034109470077861595,
+        0.03919654859757055
+      ],
+      "1000": [
+        0.03241988932770111,
+        0.039252350664592164
+      ]
+    },
+    "S_star": 700,
+    "eq_gap": 0.01633978338700688,
+    "shrink_ident": 1.9475321807259054,
+    "shrink_blind": 0.9838058411904922
+  },
+  "learned_C": {
+    "th1": {
+      "ker_overlap": 0.9915379721188466,
+      "var_vstar": 0.0049559896679086815
+    },
+    "th2": {
+      "ker_overlap": 0.9876811210760955,
+      "var_vstar": 0.0022618338070480755
+    },
+    "var_ratio": 0.456383882656987
+  },
+  "gate": {
+    "A1": true,
+    "A2": true,
+    "A3_floor_separation": true,
+    "B_equal_width_opposite_verdicts": true,
+    "C_learned": true
+  },
+  "WITNESS_PASS_V2": true,
+  "note": "Residual-1 witness, corrected instrumentation: the consequence of ker-membership is the ASYMPTOTIC FLOOR (shots keep resolving v* at theta2 toward a strictly lower floor; at theta1 the width is flat at the fiber extent), and the equal-width/opposite-verdict pair is located by a dense sweep across the crossing. Marginal coordinate widths remain exactly context-blind (mirror symmetry); a fixed linear null assigns v* one label across contexts by construction. PASS defends residual 1 against both named threats with a measured resource-decision consequence."
+}

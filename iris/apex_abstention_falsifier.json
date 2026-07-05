@@ -1,0 +1,20 @@
+{
+  "artifact": "APEX_abstention_falsifier",
+  "n_train": 300,
+  "n_test": 8,
+  "ensemble_K": 5,
+  "generic": {
+    "unc_pop": 0.0031751701209114264,
+    "unc_rot": 0.0020037519624436467,
+    "err_pop": 0.009127337771661987,
+    "err_rot": 0.016316308659432482,
+    "separates_gauge": false,
+    "overconfident_on_gauge": true
+  },
+  "apex": {
+    "twin_diam_rot": 0.044161269739356246,
+    "valid_twins": 1,
+    "separates_gauge": false
+  },
+  "verdict": "INCONCLUSIVE: generic ensemble does not flag the gauge, and the APEX twin signal is not clearly larger (twin_diam_rot=0.0442, 1/8 valid, generic unc_rot=0.0020) \u2014 needs a better fiber-extreme construction before concluding."
+}

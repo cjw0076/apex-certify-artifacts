@@ -1,0 +1,15 @@
+{
+  "artifact": "APEX_IR_dsl",
+  "acceptance": "all structural errors rejected by type",
+  "log": [
+    "answer(Known c) -> OK",
+    "gamma: Gauge under Pi={0}, Resolvable under Pi={0,pi/2} (non-factorization witness)",
+    "answer(Gauge) correctly REJECTED: cannot `answer` a Gauge; the type permits only: ABSTAIN_structural",
+    "answer(Resolvable) correctly REJECTED: cannot `answer` a Resolvable; the type permits only: QUERY (perform the probe)",
+    "low shots @pi/2 -> BudgetBlocked (ABSTAIN_budget != ABSTAIN_structural)",
+    "collapse(wide fiber) correctly REJECTED: illegal Fiber->point collapse (fiber diameter 0.5 > 0); supply assume='...' to log a typed assumption",
+    "collapse with typed assume -> logged",
+    "glue(GHZ contexts) -> Obstruction (cannot coerce local->global); consistent -> global Claim"
+  ],
+  "note": "Minimal APEX-IR embedded DSL. Value = Claim; answer accepts only Known (blind/unresolved -> TypeError = forced honesty); Fiber->point collapse illegal without a logged assume; glue returns a global Claim OR an Obstruction. The same target gamma is Gauge or Resolvable depending on the admissible interventions Pi (non-factorization witness). The two errors I made this session (abstention=ker I_M type confusion; false local=global identity) are now impossible-by-construction. certify is the engine; this DSL is the type discipline around it."
+}

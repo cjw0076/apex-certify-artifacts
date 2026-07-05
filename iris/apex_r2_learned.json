@@ -1,0 +1,38 @@
+{
+  "artifact": "APEX_CERTIFY_R2_learned",
+  "alpha": 0.05,
+  "R": 0.5,
+  "iid": {
+    "naive": {
+      "selective_miss": 0.011015911872705019,
+      "known_frac": 0.13616666666666666,
+      "c1_pass": true
+    },
+    "calibrated": {
+      "tau": 0.36715590274786647,
+      "selective_miss": 0.04454022988505747,
+      "known_frac": 0.232,
+      "abstain_frac": 0.768,
+      "c1_pass": true
+    },
+    "learned_vs_bayes_sigma_corr": 0.9860313199508761
+  },
+  "shift": {
+    "naive": {
+      "selective_miss": 0.49018067556952083,
+      "known_frac": 0.21216666666666667,
+      "c1_pass": false
+    },
+    "calibrated": {
+      "tau": -Infinity,
+      "selective_miss": 0.0,
+      "known_frac": 0.0,
+      "abstain_frac": 1.0,
+      "c1_pass": true
+    },
+    "learned_vs_bayes_sigma_corr": 0.2665494632953473
+  },
+  "R2_PASS": true,
+  "make_or_break_demonstrated": true,
+  "story": "naive learned certify is overconfident under shift (false Known); selective conformal detects untrustworthiness and abstains, preserving c1; iid it still answers"
+}

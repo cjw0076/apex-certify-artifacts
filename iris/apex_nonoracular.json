@@ -1,0 +1,49 @@
+{
+  "artifact": "APEX_nonoracular",
+  "n": 3,
+  "T": 6,
+  "steps": 3000,
+  "nphi": 2000,
+  "smoke": false,
+  "shots_swept": [
+    200,
+    2000,
+    20000
+  ],
+  "results": {
+    "informative": {
+      "200": {
+        "mermin": 1.9966963547396095,
+        "coherence_absrho0d": 0.3206485776851575
+      },
+      "2000": {
+        "mermin": 2.000208463432896,
+        "coherence_absrho0d": 0.31999380265673
+      },
+      "20000": {
+        "mermin": 1.9961705830722831,
+        "coherence_absrho0d": 0.3201394270484646
+      }
+    },
+    "deficient": {
+      "200": {
+        "mermin": 0.006344310689617859,
+        "coherence_absrho0d": 0.12571150871614614
+      },
+      "2000": {
+        "mermin": 0.0018121989417406923,
+        "coherence_absrho0d": 0.08643079704294603
+      },
+      "20000": {
+        "mermin": 0.00036997432212611026,
+        "coherence_absrho0d": 0.10758460282037656
+      }
+    }
+  },
+  "T1_records_only_learning_works": false,
+  "T1_decisive_gt3": false,
+  "T2_experiment_deficiency_confirmed": true,
+  "break_point_shots": 2000,
+  "verdict": "T1_FAIL_records_only_insufficient__T2_CONFIRM_deficiency_real",
+  "note": "Non-oracular: trained from finite Born records only (no oracle rho). Stinespring reverse guarantees a physical rho_hat (built-in physicality prior). T1: did the model LEARN coherence from records (informative modality)? T2: does it correctly fail to fabricate unobservable coherence (deficient Z-only modality = blind fiber)?"
+}

@@ -1,0 +1,118 @@
+{
+  "artifact": "APEX_obstruction_decision_benchmark",
+  "scenario": "Mermin/GHZ, eta=0.2 (Mermin 3.2>2), 4 contexts observed, finite shots",
+  "sanity_regime_discovery": {
+    "NC_high": {
+      "obstruction_rate": 0.0
+    },
+    "GHZ_high": {
+      "obstruction_rate": 1.0
+    },
+    "GHZ_low": {
+      "obstruction_rate": 0.0
+    }
+  },
+  "no_false_positive_on_control": true,
+  "ghz_high_detected_from_records": true,
+  "sweep": [
+    {
+      "C_wrong": 3.0,
+      "mean_cost": {
+        "APEX": 0.7666666666666662,
+        "AlwaysAnswer": 2.0,
+        "ConformalAbstain": 1.3333333333333333,
+        "NaiveProber": 2.100000000000001
+      },
+      "per_regime": {
+        "APEX": {
+          "NC_high": 0.0,
+          "GHZ_high": 1.0,
+          "GHZ_low": 1.2999999999999985
+        },
+        "AlwaysAnswer": {
+          "NC_high": 0.0,
+          "GHZ_high": 3.0,
+          "GHZ_low": 3.0
+        },
+        "ConformalAbstain": {
+          "NC_high": 0.0,
+          "GHZ_high": 3.0,
+          "GHZ_low": 1.0
+        },
+        "NaiveProber": {
+          "NC_high": 0.0,
+          "GHZ_high": 3.0,
+          "GHZ_low": 3.300000000000003
+        }
+      },
+      "winner": "APEX"
+    },
+    {
+      "C_wrong": 10.0,
+      "mean_cost": {
+        "APEX": 0.7666666666666662,
+        "AlwaysAnswer": 6.666666666666667,
+        "ConformalAbstain": 3.6666666666666665,
+        "NaiveProber": 6.766666666666667
+      },
+      "per_regime": {
+        "APEX": {
+          "NC_high": 0.0,
+          "GHZ_high": 1.0,
+          "GHZ_low": 1.2999999999999985
+        },
+        "AlwaysAnswer": {
+          "NC_high": 0.0,
+          "GHZ_high": 10.0,
+          "GHZ_low": 10.0
+        },
+        "ConformalAbstain": {
+          "NC_high": 0.0,
+          "GHZ_high": 10.0,
+          "GHZ_low": 1.0
+        },
+        "NaiveProber": {
+          "NC_high": 0.0,
+          "GHZ_high": 10.0,
+          "GHZ_low": 10.299999999999999
+        }
+      },
+      "winner": "APEX"
+    },
+    {
+      "C_wrong": 30.0,
+      "mean_cost": {
+        "APEX": 0.7666666666666662,
+        "AlwaysAnswer": 20.0,
+        "ConformalAbstain": 10.333333333333334,
+        "NaiveProber": 20.09999999999999
+      },
+      "per_regime": {
+        "APEX": {
+          "NC_high": 0.0,
+          "GHZ_high": 1.0,
+          "GHZ_low": 1.2999999999999985
+        },
+        "AlwaysAnswer": {
+          "NC_high": 0.0,
+          "GHZ_high": 30.0,
+          "GHZ_low": 30.0
+        },
+        "ConformalAbstain": {
+          "NC_high": 0.0,
+          "GHZ_high": 30.0,
+          "GHZ_low": 1.0
+        },
+        "NaiveProber": {
+          "NC_high": 0.0,
+          "GHZ_high": 30.0,
+          "GHZ_low": 30.29999999999997
+        }
+      },
+      "winner": "APEX"
+    }
+  ],
+  "apex_wins_of_3": 3,
+  "NEW_OBJECT_WITNESS_PASS": true,
+  "verdict": "PASS \u2014 the Obstruction branch is DECISION-LOAD-BEARING and the union cannot replicate it: on GHZ episodes every locally-tight statistical agent (conformal, always-answer, prober) glues the contexts and pays C_wrong, while APEX DISCOVERS the non-gluability from the observed tables (global-section LP, no handed regime) and abstains with a certificate \u2014 at zero false-positive cost on the non-contextual control. Probing does not fix it (NaiveProber still wrong): contextual un-answerability is a DIFFERENT TYPE from statistical un-answerability. This is the non-factorization witness: the typed calculus over {statistical, structural, contextual} un-answerability is not reducible to conformal + OED + identifiability."
+}

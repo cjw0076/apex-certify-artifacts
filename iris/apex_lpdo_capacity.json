@@ -1,0 +1,60 @@
+{
+  "artifact": "APEX_lpdo_capacity",
+  "g": 2.0,
+  "delta": 1.0471975511965976,
+  "p": 0.02,
+  "negativity_full": 0.059291871830852584,
+  "witness": "1-slot process-tensor temporal-entanglement negativity",
+  "lpdo_bond_sweep": {
+    "1": {
+      "neg": 3.8328245546469325e-16,
+      "min_eig": -1.0071119420011741e-16,
+      "overlap": 0.33411810703392614
+    },
+    "2": {
+      "neg": 1.0220835865015255e-05,
+      "min_eig": 1.0412602855820347e-13,
+      "overlap": 0.9239219213254415
+    },
+    "3": {
+      "neg": 0.14243347725466055,
+      "min_eig": 9.292555758327444e-11,
+      "overlap": 0.9626597060288655
+    },
+    "4": {
+      "neg": 0.059352249494630555,
+      "min_eig": 1.7741347416612608e-06,
+      "overlap": 0.9999999861441605
+    },
+    "6": {
+      "neg": 0.059313988443671084,
+      "min_eig": 4.902928020567044e-05,
+      "overlap": 0.9999999944911374
+    },
+    "8": {
+      "neg": 0.05929187183085257,
+      "min_eig": 6.208228022638872e-05,
+      "overlap": 0.999999999999998
+    },
+    "12": {
+      "neg": 0.05929187183085257,
+      "min_eig": 6.208228022638872e-05,
+      "overlap": 0.999999999999998
+    },
+    "16": {
+      "neg": 0.05929187183085257,
+      "min_eig": 6.208228022638872e-05,
+      "overlap": 0.999999999999998
+    }
+  },
+  "lpdo_always_psd": true,
+  "min_bond_keeping_50pct": 3,
+  "full_bond": 8,
+  "gate": {
+    "L1_psd_at_all_bonds": true,
+    "L2_fullbond_recovers": true
+  },
+  "CONFIRM": true,
+  "verdict": "CONFIRM_lpdo_capacity_preserves_witness",
+  "note": "LPDO/GHDO-class (PSD-by-purification) representation capacity test: MPS bond D of the purification of the 1-slot process-tensor Choi. Unlike raw MPO (which breaks positivity), the LPDO rep is PSD at every bond by construction; the question is how much bond D preserves the temporal back-action witness VALUE. Genuine neural-density-operator capacity knob (local bond), distinct from global eigenvalue/operator-Schmidt truncation. Answers Pillar-A crux for the tractable PSD representation."
+}

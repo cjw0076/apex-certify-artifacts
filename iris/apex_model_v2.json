@@ -1,0 +1,47 @@
+{
+  "artifact": "APEX_model_v2",
+  "steps": 12000,
+  "shots": 800,
+  "gate_efficiency_threshold": 1.15,
+  "informative": {
+    "angles": [
+      0.0,
+      0.7853981633974483,
+      1.5707963267948966
+    ],
+    "rmse_net": 0.14974288853363843,
+    "rmse_bayes_grid": 0.14936054989399247,
+    "efficiency_net_over_bayes": 1.0025598368506097,
+    "per_param_rmse_net": {
+      "gamma": 0.21208457890748533,
+      "a": 0.14657322252494853,
+      "c": 0.028376395604085298
+    },
+    "per_param_rmse_bayes": {
+      "gamma": 0.21133254141831861,
+      "a": 0.1465360841745748,
+      "c": 0.028132802319783365
+    }
+  },
+  "deficient": {
+    "angles": [
+      0.0
+    ],
+    "blind_var": 0.2354421317577362,
+    "ident_var": 0.001050598337315023,
+    "blind_over_ident_ratio": 224.10289774439138,
+    "top2_overlap_with_kerIM": 0.9999888362361493
+  },
+  "gate": {
+    "Gprime_near_bayes": true,
+    "A1_abstains_on_kerIM": true,
+    "A2_eigvec_aligns_kerIM": true
+  },
+  "CONFIRM_V2": true,
+  "diagnosis": {
+    "v1_gate_G_was_attainable": true,
+    "v1_verdict_stands": "apex_model.json CONFIRM=False is the recorded v1 verdict; v2 is a new predeclared gate (efficiency vs exact Bayes), not a relabel.",
+    "note": "If rmse_bayes > 0.15, v1 failed G because the ABSOLUTE gate was structurally unattainable at S=800: gamma is weakly identifiable near a=0 even in the informative modality (dp/dgamma \u221d a), so the Bayes-optimal generator itself exceeds 0.15 \u2014 the gate conflated generation quality with genuine non-identifiability. If rmse_bayes <= 0.15, v1 was training-limited and v2 must close the gap; G' judges exactly that."
+  },
+  "note": "Integrated APEX model v2: amortized net from finite Born records -> (theta_hat, Sigma_hat), gated by EFFICIENCY against an exact grid-Bayes reference on the same records, plus the v1 abstention geometry (A1 blind-variance ratio, A2 ker-alignment). One run, verdict as-is."
+}

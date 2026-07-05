@@ -1,0 +1,91 @@
+{
+  "artifact": "APEX_e2b_oof_multisize",
+  "train_N": 3,
+  "oof_sizes": [
+    4,
+    5,
+    6
+  ],
+  "n_calib_per_size": 40,
+  "n_test_per_size": 120,
+  "in_family_N3": {
+    "pop": {
+      "sigma": 0.05135807287956001,
+      "err": 0.06254966623713118,
+      "calib": 0.8210766894399905,
+      "calib_recal": 0.8210766894399905
+    },
+    "gauge": {
+      "sigma": 0.09306453188320722,
+      "err": 0.08459054396814848,
+      "calib": 1.1001765388605316,
+      "calib_recal": 1.1001765388605316
+    }
+  },
+  "per_size": {
+    "4": {
+      "pop": {
+        "sigma": 0.0262136265266561,
+        "err": 0.10537350719114401,
+        "calib": 0.2487686632571265,
+        "calib_recal": 0.9444557921419207,
+        "coverage_q90": 0.8666666666666667,
+        "lambda": 3.7965223584681733,
+        "q90": 8.244040634568155
+      },
+      "gauge": {
+        "sigma": 0.06401262290201788,
+        "err": 0.07825476990313367,
+        "calib": 0.8180028256584847,
+        "calib_recal": 0.8048120074008238,
+        "coverage_q90": 0.8291666666666667,
+        "lambda": 0.9838743610120878,
+        "q90": 2.1430721796058085
+      }
+    },
+    "5": {
+      "pop": {
+        "sigma": 0.015579902465886782,
+        "err": 0.19383062454088099,
+        "calib": 0.08037895199889226,
+        "calib_recal": 1.1306494011036736,
+        "coverage_q90": 0.9466666666666667,
+        "lambda": 14.066485976568288,
+        "q90": 25.226577109164182
+      },
+      "gauge": {
+        "sigma": 0.050064378406248944,
+        "err": 0.10770531335346217,
+        "calib": 0.46482737803241003,
+        "calib_recal": 1.0861635523047903,
+        "coverage_q90": 0.895,
+        "lambda": 2.336703050716298,
+        "q90": 3.7047710611615123
+      }
+    },
+    "6": {
+      "pop": {
+        "sigma": 0.010791771736741326,
+        "err": 0.2603106895016751,
+        "calib": 0.04145727460290056,
+        "calib_recal": 1.0343083123472954,
+        "coverage_q90": 0.9222222222222223,
+        "lambda": 24.948777319648745,
+        "q90": 38.251255094942785
+      },
+      "gauge": {
+        "sigma": 0.0485740198214391,
+        "err": 0.17463830608664116,
+        "calib": 0.27814069495921856,
+        "calib_recal": 1.0453669541070463,
+        "coverage_q90": 0.8986111111111111,
+        "lambda": 3.758410664287438,
+        "q90": 5.139235669100188
+      }
+    }
+  },
+  "P1_raw_gauge_transfer_all_sizes": false,
+  "P2_recalibration_repairs": false,
+  "OOF_MULTISIZE_PASS": false,
+  "verdict": "OOF debt NOT fully closed (honest): P1(raw gauge in-band at all sizes)=False [gauge sigma/err {4: 0.82, 5: 0.46, 6: 0.28}], P2(recalibration repairs identifiable + coverage in-band)=False [identifiable raw {4: 0.25, 5: 0.08, 6: 0.04} -> recal {4: 0.94, 5: 1.13, 6: 1.03}]. Scope the contract accordingly; no relabel."
+}

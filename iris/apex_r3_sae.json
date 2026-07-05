@@ -1,0 +1,59 @@
+{
+  "artifact": "APEX_CERTIFY_R3_sae",
+  "layer": 6,
+  "k_sae": 5,
+  "d_model": 768,
+  "n_acts": 22766,
+  "var_explained": [
+    0.798700213432312,
+    0.7989083528518677,
+    0.7993054986000061,
+    0.7996877431869507,
+    0.7991800308227539
+  ],
+  "alive_features": [
+    3072,
+    3072,
+    3072,
+    3072,
+    3072
+  ],
+  "mean_L0": [
+    17.66313934326172,
+    17.712379455566406,
+    17.594219207763672,
+    17.591760635375977,
+    17.680225372314453
+  ],
+  "matched_fidelity": true,
+  "mcs_real_threshold": 0.9,
+  "gauge_stats": {
+    "frac_features_unstable_min_orbit": 0.8512369791666666,
+    "mean_min_orbit_mcs": 0.6870794892311096,
+    "mcs_spectrum_quantiles": {
+      "0.1": 0.42123929858207704,
+      "0.25": 0.5438245236873627,
+      "0.5": 0.7027188241481781,
+      "0.75": 0.8443643301725388,
+      "0.9": 0.9283376038074493,
+      "0.95": 0.9520317524671554,
+      "0.99": 0.9742990601062774
+    },
+    "frac_stable": 0.14876302083333334
+  },
+  "naive": {
+    "known_frac": 1.0,
+    "selective_miss": 0.7096354166666666,
+    "c1_pass": false
+  },
+  "calibrated": {
+    "tau": 0.9542488215090353,
+    "known_frac": 0.044921875,
+    "abstain_frac": 0.955078125,
+    "selective_miss": 0.043478260869565216,
+    "c1_pass": true
+  },
+  "gauge_dependence_demonstrated": true,
+  "R3_PASS": true,
+  "story": "equally-good SAEs (matched fidelity) disagree on per-feature identity (low cross-dictionary MCS = gauge); trusting one SAE ships gauge artifacts as real features; MCS-stability + selective calibration abstains on the gauge-dependent feature claims"
+}

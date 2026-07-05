@@ -1,0 +1,10 @@
+{
+  "artifact": "APEX_keystone_thmC",
+  "quantum_mermin_GHZ3": 3.999999999999999,
+  "common_refinement_LHV_max": 2.0,
+  "common_refinement_LHV_min": -2.0,
+  "classical_diagonal_state_value": 0.0,
+  "CONFIRM_no_common_refinement": true,
+  "verdict": "THM_C_CONFIRMED: quantum=4 strictly exceeds the common-refinement (non-contextual) bound 2, so NO single joint experiment over the incompatible X/Y contexts reproduces the quantum statistics -> contextuality = no upper bound in the deficiency order; the single-object Mermin gate is its operational witness.",
+  "note": "Common-refinement model = single joint value-assignment to all observables (contexts = marginals); LP max over the polytope is at a vertex, so 2^6=64 deterministic enum suffices."
+}

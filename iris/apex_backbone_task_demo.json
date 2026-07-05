@@ -1,0 +1,82 @@
+{
+  "artifact": "APEX_backbone_task_demo",
+  "seed": 2,
+  "n_eval": 1000,
+  "costs": {
+    "wrong": 20.0,
+    "buy": 1.0,
+    "abstain": 3.0
+  },
+  "alpha_claim": 0.05,
+  "margin": 0.5,
+  "q_min": 0.4,
+  "resolve_ratio": 1.3,
+  "thresholds": {
+    "pop/orient": 1518.1150458939032,
+    "pop/pres": 36.067770179667896,
+    "rot/orient": 2.391910312648392,
+    "rot/pres": 17.46802707403535
+  },
+  "q_after_buy": {
+    "orient": 0.7777777777777778,
+    "pres": 0.01494793416190796
+  },
+  "reduction_ratios": [
+    1.9567205832009298,
+    1.9073126769202333,
+    1.7667394981832791,
+    0.9595708601271203,
+    1.0957354299796802,
+    1.3469893046695296,
+    0.9819878779497392,
+    1.1078311048856064,
+    1.1156517345929369,
+    1.9422971651001357,
+    2.0099447226337603,
+    1.9564350108618649,
+    1.7224950069847547
+  ],
+  "policies": {
+    "backbone": {
+      "mean_cost": 2.53,
+      "false_claim_rate": 0.023936170212765957,
+      "coverage": 0.376,
+      "abstain_rate": 0.624,
+      "buy_rate_orient": 1.0,
+      "buy_rate_pres": 0.0,
+      "false_claim_rate_orient": 0.024193548387096774
+    },
+    "naive": {
+      "mean_cost": 8.36,
+      "false_claim_rate": 0.418,
+      "coverage": 1.0,
+      "abstain_rate": 0.0,
+      "buy_rate_orient": 0.0,
+      "buy_rate_pres": 0.0,
+      "false_claim_rate_orient": 0.5104602510460251
+    },
+    "spendall": {
+      "mean_cost": 5.6,
+      "false_claim_rate": 0.23,
+      "coverage": 1.0,
+      "abstain_rate": 0.0,
+      "buy_rate_orient": 1.0,
+      "buy_rate_pres": 1.0,
+      "false_claim_rate_orient": 0.06903765690376569
+    }
+  },
+  "gates": {
+    "t1_false": 0.05,
+    "t3_pres_buy": 0.2,
+    "t3_orient_buy": 0.5,
+    "t4_naive_orient": 0.3
+  },
+  "gate": {
+    "T1_honest_claims": true,
+    "T2_decision_advantage": true,
+    "T3_targeted_intervention": true,
+    "T4_hazard_real": true
+  },
+  "TASK_PASS": true,
+  "note": "The integrated backbone performing a deployment task end-to-end: E2-C amortized certificate -> selective thresholds calibrated on a slice (residual-5 machinery) -> ClaimAudit -> the REAL IRIS route_claim as the policy, buying the DFT intervention only where its own calibration says the purchase is expected-value positive. Scored on decision cost vs naive fit-claiming and spend-all."
+}

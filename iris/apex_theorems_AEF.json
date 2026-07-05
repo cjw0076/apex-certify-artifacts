@@ -1,0 +1,44 @@
+{
+  "artifact": "keystone_theorems_AEF",
+  "theoremA": {
+    "rows": {
+      "20": {
+        "err_c": 0.1666970440354366,
+        "err_gamma": 0.22405727530230235
+      },
+      "100": {
+        "err_c": 0.07326897512729871,
+        "err_gamma": 0.2233021917345912
+      },
+      "500": {
+        "err_c": 0.03380591413952379,
+        "err_gamma": 0.23284984389636953
+      },
+      "2500": {
+        "err_c": 0.014319145056327308,
+        "err_gamma": 0.21806398342333097
+      }
+    },
+    "c_recoverable": true,
+    "gamma_not_recoverable": true
+  },
+  "theoremE": {
+    "ghz_mismatch": 2.0,
+    "noncontextual_mismatch": 0.0
+  },
+  "theoremF": {
+    "rank_informative": 2,
+    "rank_deficient": 1,
+    "kerD_dim": 2,
+    "kerD_overlap_gamma_a": 1.0,
+    "postprocess_MI_to_MD_exact": true,
+    "note": "rank I_MI=2 (gamma-a compensation, E1); strict Le Cam ordering M_I>M_D verified"
+  },
+  "gate": {
+    "A_fiber_factorization": true,
+    "E_contextual_gluing": true,
+    "F_lecam_recoverability": true
+  },
+  "CONFIRM": true,
+  "note": "Completes the keystone A-F. A: exact recovery iff target constant on observation fibers (c recoverable, gamma not, at phi=0). E: GHZ has no global section -> any non-abstaining cross-context decoder has positive forced mismatch (>0.1) vs 0 for a non-contextual control. F: Le Cam/post-processing governs recoverability -- M_I={Z,X,Y} rank-3 >= M_D={Z} rank-1, ker I_{M_D}=span(gamma,a)=the Theorem-C mandatory-abstention directions, M_I->M_D exact post-processing. Global theorem rests on Blackwell-Le Cam, not SLD-QFI."
+}

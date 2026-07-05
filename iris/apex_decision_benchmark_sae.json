@@ -1,0 +1,67 @@
+{
+  "artifact": "APEX_decision_benchmark_SAE",
+  "data": "Gemma Scope 16k L0{22,41} + 65k L0_72 (label)",
+  "n_test": 8192,
+  "survival_base": 0.7559814453125,
+  "margin": {
+    "intrinsic": 0.29,
+    "full": 0.31
+  },
+  "resolve_predictor_auc": null,
+  "sweep": [
+    {
+      "C_wrong": 3.0,
+      "mean_cost": {
+        "APEX": 0.8076293945312524,
+        "AlwaysAnswer": 0.7236328125,
+        "ConformalAbstain": 0.8092041015625,
+        "NaiveProber": 0.9454833984375921
+      },
+      "winner": "AlwaysAnswer"
+    },
+    {
+      "C_wrong": 10.0,
+      "mean_cost": {
+        "APEX": 1.0024536132812525,
+        "AlwaysAnswer": 2.412109375,
+        "ConformalAbstain": 0.99462890625,
+        "NaiveProber": 1.2804443359374598
+      },
+      "winner": "ConformalAbstain"
+    },
+    {
+      "C_wrong": 30.0,
+      "mean_cost": {
+        "APEX": 1.559094238281246,
+        "AlwaysAnswer": 7.236328125,
+        "ConformalAbstain": 1.5244140625,
+        "NaiveProber": 2.237475585937243
+      },
+      "winner": "ConformalAbstain"
+    }
+  ],
+  "apex_wins_of_3": 0,
+  "action_rates_at_Cw10": {
+    "APEX": {
+      "claim": 0.281982421875,
+      "probe": 0.0203857421875,
+      "abstain": 0.718017578125
+    },
+    "AlwaysAnswer": {
+      "claim": 1.0,
+      "probe": 0.0,
+      "abstain": 0.0
+    },
+    "ConformalAbstain": {
+      "claim": 0.270263671875,
+      "probe": 0.0,
+      "abstain": 0.729736328125
+    },
+    "NaiveProber": {
+      "claim": 0.4169921875,
+      "probe": 0.729736328125,
+      "abstain": 0.5830078125
+    }
+  },
+  "verdict": "HONEST NEGATIVE \u2014 APEX wins 0/3 on the real SAE task. The optimal policy is just ConformalAbstain (claim-confident, abstain-rest, NEVER probe); APEX correctly LEARNS this (its resolve-predictor probes only ~2%, having learned the probe rarely resolves) and converges to ConformalAbstain, marginally worse for the residual probing. ROOT CAUSE: on this task the probe (consulting another SAE) is NOT a decisive resolving intervention \u2014 it adds little over the intrinsic confidence \u2014 so APEX's probe-planner has nothing to exploit. APEX still beats the naive always-prober (anti-waste transfers) and the always-claimer at high stakes, but not the optimal abstainer. So APEX's decision-cost advantage is CONDITIONAL on the domain having cheap, DECISIVE probes; the controlled toy had them by construction, SAE-attribution does not. The \"controlled-only\" hole is NOT cleanly closed by this task."
+}

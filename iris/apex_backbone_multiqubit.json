@@ -1,0 +1,99 @@
+{
+  "artifact": "APEX_backbone_multiqubit",
+  "S": 20000,
+  "delta": 1.0471975511965976,
+  "p": 0.06,
+  "J": 0.4,
+  "nsteps": 8,
+  "steps": 2500,
+  "smoke": false,
+  "results": {
+    "2": {
+      "n": 2,
+      "d": 4,
+      "n_informative_paulis": 15,
+      "n_full_paulis": 15,
+      "n_deficient_paulis": 3,
+      "informative": {
+        "k3": 0.8087746060390548,
+        "nsit2": 0.023140154219885467,
+        "info": {
+          "times": [
+            1,
+            4,
+            7
+          ],
+          "gap": 3,
+          "C": [
+            0.657987595094002,
+            0.4965286304048516,
+            0.34574161945979864
+          ]
+        }
+      },
+      "deficient": {
+        "k3": 1.0010189908411284,
+        "nsit2": 4.267351169795486e-05,
+        "info": {
+          "times": [
+            1,
+            2,
+            3
+          ],
+          "gap": 1,
+          "C": [
+            0.9965456851384287,
+            0.9965470403699355,
+            0.9920737346672356
+          ]
+        }
+      }
+    },
+    "3": {
+      "n": 3,
+      "d": 8,
+      "n_informative_paulis": 36,
+      "n_full_paulis": 63,
+      "n_deficient_paulis": 7,
+      "informative": {
+        "k3": 0.7294269867502491,
+        "nsit2": 0.014688295153759023,
+        "info": {
+          "times": [
+            2,
+            3,
+            4
+          ],
+          "gap": 1,
+          "C": [
+            0.36095402493237505,
+            0.35916616246035665,
+            -0.009306799357517409
+          ]
+        }
+      },
+      "deficient": {
+        "k3": 0.9690038188633602,
+        "nsit2": 0.0008826439101166095,
+        "info": {
+          "times": [
+            6,
+            7,
+            8
+          ],
+          "gap": 1,
+          "C": [
+            0.812651720615625,
+            0.8131394978763004,
+            0.6567873996285652
+          ]
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "2": "ABSTAIN_ONLY",
+    "3": "ABSTAIN_ONLY"
+  },
+  "note": "multi-qubit scale of the back-action witness with INCOMPLETE Pauli-tomography records. Informative modality is a strict subset of the 4^n-1 Paulis (biased even at infinite shots -> not oracle, closing the single-qubit caveat). T1: back-action (K3>1,NSIT>0) survives the incomplete informative modality; T2: diagonal-deficient modality abstains (coherence in ker I_M). Q=Z_1 (single-qubit-precession-driven); entangled state + incomplete multi-qubit modality + growing d are the multi-qubit content. Intrinsically-entangled temporal witness = next step."
+}

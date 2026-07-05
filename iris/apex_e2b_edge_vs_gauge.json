@@ -1,0 +1,61 @@
+{
+  "artifact": "APEX_e2b_edge_vs_gauge",
+  "sweep": [
+    {
+      "coh": 0.0,
+      "ratio_pooled": 0.8326204715395468,
+      "ratio_identifiable": 0.8756752474838557,
+      "ratio_gauge": 0.852391276546427
+    },
+    {
+      "coh": 0.25,
+      "ratio_pooled": 0.7688238130048578,
+      "ratio_identifiable": 0.7153044206712478,
+      "ratio_gauge": 0.8745199419170072
+    },
+    {
+      "coh": 0.5,
+      "ratio_pooled": 0.7815919212556498,
+      "ratio_identifiable": 0.7577035569051133,
+      "ratio_gauge": 0.8127382137137306
+    },
+    {
+      "coh": 0.75,
+      "ratio_pooled": 0.8690945764501568,
+      "ratio_identifiable": 0.8537109924301524,
+      "ratio_gauge": 0.8768548448466778
+    },
+    {
+      "coh": 1.0,
+      "ratio_pooled": 0.8202481162898146,
+      "ratio_identifiable": 0.7454588663188384,
+      "ratio_gauge": 0.9019046242427647
+    }
+  ],
+  "ratio_pooled": [
+    0.8326204715395468,
+    0.7688238130048578,
+    0.7815919212556498,
+    0.8690945764501568,
+    0.8202481162898146
+  ],
+  "ratio_gauge": [
+    0.852391276546427,
+    0.8745199419170072,
+    0.8127382137137306,
+    0.8768548448466778,
+    0.9019046242427647
+  ],
+  "ratio_identifiable": [
+    0.8756752474838557,
+    0.7153044206712478,
+    0.7577035569051133,
+    0.8537109924301524,
+    0.7454588663188384
+  ],
+  "control_world_coh_lowbudget": 0.86,
+  "control_world_coh_highbudget": 0.85,
+  "control_abstworld_highbudget": 1.08,
+  "aleatoric_edge_is_distribution_dependent": true,
+  "verdict": "HONEST WALK-BACK of the re-strengthening (critic #2 substantially VINDICATED): on THIS world distribution (complete-graph world_coh) a deep ENSEMBLE ranks errors as well or BETTER than the aleatoric sigma_hat on every block (pooled [0.83, 0.77, 0.78, 0.87, 0.82], gauge [0.85, 0.87, 0.81, 0.88, 0.9], all <1), and this does NOT grow with coherence. A budget control rules out under-training (world_coh ratio 0.85 at both 400/3000 and 700/4000) \u2014 the sign is set by the WORLD DISTRIBUTION: aleatoric wins (~1.1x) on the apex_abstention_falsifier family, ensemble wins (~0.85x) here. So there is NO robust/universal aleatoric-over-ensemble law; the conformal_ensemble 1.12 was distribution-specific. NET: aleatoric ~= deep-ensemble (|effect| <=15%, sign flips with distribution); the specific uncertainty MECHANISM is NOT load-bearing. What IS durable is the CONTRACT (some calibrated uncertainty + selective abstention), mechanism-agnostic. The user's 'go test it' caught my over-claim."
+}

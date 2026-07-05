@@ -1,0 +1,30 @@
+{
+  "artifact": "APEX_model",
+  "steps": 4000,
+  "shots": 800,
+  "informative": {
+    "angles": [
+      0.0,
+      0.7853981633974483,
+      1.5707963267948966
+    ],
+    "rmse": 0.19978387367400643
+  },
+  "deficient": {
+    "angles": [
+      0.0
+    ],
+    "rmse": 0.2753690565914838,
+    "blind_var": 0.23585245013237,
+    "ident_var": 0.0011927071027457714,
+    "blind_over_ident_ratio": 197.74548972619186,
+    "top2_overlap_with_kerIM": 0.9995387183493851
+  },
+  "gate": {
+    "G_generation": false,
+    "A1_abstains_on_kerIM": true,
+    "A2_eigvec_aligns_kerIM": true
+  },
+  "CONFIRM": false,
+  "note": "Integrated APEX model: amortized net from finite Born records -> (theta_hat, full covariance Sigma_hat). Generates AND reports its own blind fiber: Sigma_hat blows up on ker I_M (the Z-only modality cannot see gamma,a) with its large-variance eigenspace aligned to the analytic ker I_M, while staying tight on the identifiable direction. The epistemic-humility contract as one trained model (multi-parameter, modality-gated, eigen-aligned) -- the differentiator a Transformer lacks."
+}

@@ -1,0 +1,105 @@
+{
+  "artifact": "APEX_gauge_witness_residual1",
+  "angle_g1_g2_deg": 59.99932852299204,
+  "vstar_overlap_ghat2": 0.8660195439826457,
+  "fixed_linear_surrogate": {
+    "ident_fraction_of_vstar": 0.2499949253314594,
+    "note": "one number for BOTH contexts by construction -> predicted var-ratio 1.0 and identical shot-scaling; measured ratio and scaling below refute any fixed-null classification"
+  },
+  "bayes": {
+    "th1": {
+      "250": {
+        "std_vstar": 0.0684624168186713,
+        "std_g1": 0.048559866261741844,
+        "coord_std": [
+          0.06400727412110065,
+          0.0657752396732306,
+          0.05788013870466826
+        ]
+      },
+      "1000": {
+        "std_vstar": 0.07146750075011063,
+        "std_g1": 0.03103552520723917,
+        "coord_std": [
+          0.06383772728024756,
+          0.06638762674155413,
+          0.05208697834646648
+        ]
+      },
+      "4000": {
+        "std_vstar": 0.07388237942148754,
+        "std_g1": 0.016614788607588363,
+        "coord_std": [
+          0.06459375548994334,
+          0.06763100073075147,
+          0.049593583543967555
+        ]
+      }
+    },
+    "th2": {
+      "250": {
+        "std_vstar": 0.05457849847091995,
+        "std_g1": 0.06508452266894611,
+        "coord_std": [
+          0.06381461582476149,
+          0.07027587493550704,
+          0.058090834716475824
+        ]
+      },
+      "1000": {
+        "std_vstar": 0.04470941579523188,
+        "std_g1": 0.06383943728709494,
+        "coord_std": [
+          0.06383774254760588,
+          0.06635344917693316,
+          0.05216802117647751
+        ]
+      },
+      "4000": {
+        "std_vstar": 0.03985096430075797,
+        "std_g1": 0.06442619101241548,
+        "coord_std": [
+          0.06466007527837574,
+          0.067709850577784,
+          0.04952157744144855
+        ]
+      }
+    },
+    "var_ratio_th2_over_th1": 0.29093496744520525,
+    "max_marginal_coord_diff": 0.0014519237645968675,
+    "shrink_vstar_th2_250to1000": 1.2207383500801765,
+    "shrink_vstar_th1_250to1000": 0.9579517417021934
+  },
+  "width_confound_B": null,
+  "learned_C": {
+    "th1": {
+      "ker_overlap": 0.9906491271317341,
+      "var_vstar": 0.0052674324927802245
+    },
+    "th2": {
+      "ker_overlap": 0.9984076626687011,
+      "var_vstar": 0.0020114787011717315
+    },
+    "var_ratio": 0.38187080782311933
+  },
+  "gate": {
+    "A1_rotating_null_tracked": true,
+    "A2_marginals_blind_directional_not": true,
+    "A3_consequence_shot_scaling": false,
+    "B_equal_width_opposite_verdicts": false,
+    "C_learned_certificate": true,
+    "thresholds": {
+      "a1_ratio": 0.5,
+      "a2_marg": 0.1,
+      "a3_shrink_ident": 1.4,
+      "a3_shrink_blind": 1.15,
+      "b_eq": 0.1,
+      "b_shrink_ident": 1.4,
+      "b_shrink_blind": 1.15,
+      "c_overlap": 0.8,
+      "c_ratio": 0.6
+    }
+  },
+  "WITNESS_PASS": false,
+  "note": "Non-factorization witness for residual 1 (gauge-aligned calibrated abstention). Defeats the marginal-width diagnostic exactly (mirror symmetry: coordinate widths identical across contexts) and any fixed linear null space (ker I_M rotates 60 deg between contexts; a fixed surrogate assigns v* one label and is wrong at one context), while the record-conditioned certificate (Bayes and LEARNED) classifies v* correctly at both and predicts the measured divergent 4x-shot consequence \u2014 the CERTIFY resource decision differs across contexts."
+}

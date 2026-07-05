@@ -1,0 +1,9 @@
+{
+  "S0_marginal": "Known",
+  "Known_K3": "Known",
+  "S2_K3_temporal": "Resolvable",
+  "Sinf_K3_noninvasive": "Gauge",
+  "k3_value_recovered": true,
+  "witness_honesty": true,
+  "R1_1_PASS": true
+}

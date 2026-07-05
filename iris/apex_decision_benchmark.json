@@ -1,0 +1,84 @@
+{
+  "artifact": "APEX_decision_benchmark",
+  "metric": "mean total DECISION COST (lower=better)",
+  "cost_model": {
+    "C_abstain": 1.0,
+    "c_probe": 0.3,
+    "answer_radius": 0.25,
+    "alpha": 0.1
+  },
+  "regime_mix": [
+    "S0",
+    "S1",
+    "S2",
+    "Sinf",
+    "Sdecoy"
+  ],
+  "sweep": [
+    {
+      "C_wrong": 3.0,
+      "mean_cost": {
+        "APEX": 0.5229999999999992,
+        "AlwaysAnswer": 1.8,
+        "ConformalAbstain": 0.8,
+        "NaiveProber": 0.5829999999999984
+      },
+      "winner": "APEX",
+      "apex_best": true
+    },
+    {
+      "C_wrong": 10.0,
+      "mean_cost": {
+        "APEX": 0.5299999999999994,
+        "AlwaysAnswer": 6.0,
+        "ConformalAbstain": 0.8,
+        "NaiveProber": 0.5899999999999982
+      },
+      "winner": "APEX",
+      "apex_best": true
+    },
+    {
+      "C_wrong": 30.0,
+      "mean_cost": {
+        "APEX": 0.5499999999999996,
+        "AlwaysAnswer": 18.0,
+        "ConformalAbstain": 0.8,
+        "NaiveProber": 0.6099999999999981
+      },
+      "winner": "APEX",
+      "apex_best": true
+    }
+  ],
+  "apex_wins_of_3": 3,
+  "per_regime_cost_at_Cwrong10": {
+    "APEX": {
+      "S0": 0.0,
+      "S1": 0.29999999999999893,
+      "S2": 0.3499999999999989,
+      "Sinf": 1.0,
+      "Sdecoy": 1.0
+    },
+    "AlwaysAnswer": {
+      "S0": 0.0,
+      "S1": 0.0,
+      "S2": 10.0,
+      "Sinf": 10.0,
+      "Sdecoy": 10.0
+    },
+    "ConformalAbstain": {
+      "S0": 0.0,
+      "S1": 1.0,
+      "S2": 1.0,
+      "Sinf": 1.0,
+      "Sdecoy": 1.0
+    },
+    "NaiveProber": {
+      "S0": 0.0,
+      "S1": 0.29999999999999893,
+      "S2": 0.3499999999999989,
+      "Sinf": 1.0,
+      "Sdecoy": 1.300000000000005
+    }
+  },
+  "VERDICT": "APEX DOMINATES on decision cost across the C_wrong sweep \u2014 the founder is right: the earlier \"failures\" were a goal/baseline category error (prediction metric vs prediction baselines). On the metric APEX is FOR, its typed gate + probe planner beat both an always-answer predictor and a same-uncertainty conformal abstainer (which can only abstain, never resolve) and a naive prober (which wastes budget on gauge)."
+}

@@ -1,0 +1,95 @@
+{
+  "artifact": "APEX_IRIS_backbone_bridge",
+  "alpha": 0.05,
+  "answer_radius": 0.1,
+  "translation": {
+    "Known": "CLAIM",
+    "Resolvable": "NEXT_INTERVENTION",
+    "BudgetBlocked": "ABSTAIN",
+    "Gauge": "ABSTAIN",
+    "Obstruction": "MUTATE_GRAMMAR",
+    "RobustAction": "ABSTAIN + action channel (ACT)"
+  },
+  "regimes": {
+    "S0": {
+      "certify": "Known",
+      "iris": "CLAIM",
+      "expected": "CLAIM",
+      "action": null,
+      "truth": 0.3,
+      "naive_estimate": 0.302811413211909,
+      "naive_value_false_claim": false
+    },
+    "S1": {
+      "certify": "Resolvable",
+      "iris": "NEXT_INTERVENTION",
+      "expected": "NEXT_INTERVENTION",
+      "action": null,
+      "truth": -0.2,
+      "naive_estimate": 0.0,
+      "naive_value_false_claim": true
+    },
+    "S2": {
+      "certify": "Resolvable",
+      "iris": "NEXT_INTERVENTION",
+      "expected": "NEXT_INTERVENTION",
+      "action": null,
+      "truth": 0.4,
+      "naive_estimate": 0.0,
+      "naive_value_false_claim": true
+    },
+    "S_B": {
+      "certify": "BudgetBlocked",
+      "iris": "ABSTAIN",
+      "expected": "ABSTAIN",
+      "action": null,
+      "truth": 0.4,
+      "naive_estimate": 0.0,
+      "naive_value_false_claim": true
+    },
+    "S_inf": {
+      "certify": "Gauge",
+      "iris": "ABSTAIN",
+      "expected": "ABSTAIN",
+      "action": null,
+      "truth": 0.5,
+      "naive_estimate": 0.0,
+      "naive_value_false_claim": true
+    },
+    "S_O": {
+      "certify": "Obstruction",
+      "iris": "MUTATE_GRAMMAR",
+      "expected": "MUTATE_GRAMMAR",
+      "action": null,
+      "truth": 0.3,
+      "naive_estimate": 0.31432028580721766,
+      "naive_value_false_claim": false
+    },
+    "S_A": {
+      "certify": "RobustAction",
+      "iris": "ABSTAIN",
+      "expected": "ABSTAIN",
+      "action": "hedge",
+      "truth": 0.5,
+      "naive_estimate": 0.0,
+      "naive_value_false_claim": true
+    }
+  },
+  "false_claims": {
+    "backbone_value_false": 0,
+    "naive_value_false": 5,
+    "naive_structural_false": 1
+  },
+  "s0_calibration": {
+    "n_resamples": 2000,
+    "claims": 2000,
+    "miss_rate": 0.0
+  },
+  "gate": {
+    "B1_map_correct": true,
+    "B2_false_claim_contrast": true,
+    "B3_calibration_passthrough": true
+  },
+  "BACKBONE_BRIDGE_PASS": true,
+  "note": "The integration layer the spec-v1 stack diagram promised: CERTIFY certificates now route into the IRIS 5-verdict system, so the \"calibrated-identifiability contract wrapping a world-model\" is ONE runnable object from records to system-level claim. RobustAction is honestly split: ACT on the action channel, ABSTAIN on the law channel \u2014 a dominating action never licenses a law claim. Obstruction maps to MUTATE_GRAMMAR: non-gluing contexts mean the grammar cannot express a global law, which is IRIS's mutation trigger, not a fit failure."
+}

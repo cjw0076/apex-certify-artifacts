@@ -1,0 +1,45 @@
+{
+  "artifact": "E2_graph_lindblad_learner",
+  "rows": [
+    {
+      "world": "H!=0",
+      "modality": "pop-only",
+      "rot_err_GL": 0.13182842338974873,
+      "rot_err_CTMC": 0.1318284233887301,
+      "GL_beats_CTMC": false,
+      "ctmc_observed_err": 0.003966230515223571,
+      "certify": "Gauge/ABSTAIN"
+    },
+    {
+      "world": "H!=0",
+      "modality": "+rot-basis",
+      "rot_err_GL": 0.0017852503726672577,
+      "rot_err_CTMC": 0.1318284233887301,
+      "GL_beats_CTMC": true,
+      "ctmc_observed_err": 0.13579465390395368,
+      "certify": "ANSWER"
+    },
+    {
+      "world": "H==0(control)",
+      "modality": "pop-only",
+      "rot_err_GL": 5.853646904012301e-11,
+      "rot_err_CTMC": 6.930378240779459e-12,
+      "GL_beats_CTMC": false,
+      "ctmc_observed_err": 0.00039589589408893413,
+      "certify": "Gauge/ABSTAIN"
+    },
+    {
+      "world": "H==0(control)",
+      "modality": "+rot-basis",
+      "rot_err_GL": 0.00026365683967166545,
+      "rot_err_CTMC": 6.930378240779459e-12,
+      "GL_beats_CTMC": false,
+      "ctmc_observed_err": 0.0003958959010193124,
+      "certify": "Gauge/ABSTAIN"
+    }
+  ],
+  "gate_pass": true,
+  "certify_consistent": true,
+  "E2_PASS": true,
+  "story": "graph-Lindblad learner beats CTMC on held-out rotated basis ONLY when coherence is present AND observed; under population-only the coherence is Gauge and certify abstains \u2014 E1 modality-gating lifted to a learner, honest identifiability output"
+}

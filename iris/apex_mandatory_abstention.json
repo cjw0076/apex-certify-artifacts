@@ -1,0 +1,74 @@
+{
+  "artifact": "mandatory_abstention",
+  "alpha": 0.05,
+  "shots": 60,
+  "results": {
+    "theoremB": [
+      {
+        "p1": 0.5,
+        "record_TV": 0.0,
+        "abstain": 1.0,
+        "bound": 0.9,
+        "err0": 0.0,
+        "err1": 0.0,
+        "holds": true,
+        "tight": false
+      },
+      {
+        "p1": 0.55,
+        "record_TV": 0.30320542254293675,
+        "abstain": 0.7867773478319278,
+        "bound": 0.5967945774570633,
+        "err0": 0.04995612809297731,
+        "err1": 0.049656782272799814,
+        "holds": true,
+        "tight": false
+      },
+      {
+        "p1": 0.6,
+        "record_TV": 0.5632875126358722,
+        "abstain": 0.5044132964313848,
+        "bound": 0.33671248736412784,
+        "err0": 0.04623049053646181,
+        "err1": 0.044480314184217495,
+        "holds": true,
+        "tight": false
+      },
+      {
+        "p1": 0.7,
+        "record_TV": 0.8905313794983396,
+        "abstain": 0.02700061049788224,
+        "bound": 0.009468620501660419,
+        "err0": 0.04623049053646181,
+        "err1": 0.03623751946731629,
+        "holds": true,
+        "tight": true
+      }
+    ],
+    "theoremC": {
+      "gamma0": 0.3,
+      "gamma1": 0.8,
+      "record_TV": 0.0,
+      "abstain": 1.000000000000001,
+      "mandatory_bound": 0.9,
+      "target_gap": 0.5
+    },
+    "theoremD": {
+      "ell1": {
+        "slope_log_nmin_vs_log_eps": -2.000642385748837,
+        "expected": -2
+      },
+      "ell2": {
+        "slope_log_nmin_vs_log_eps": -4.000021198006854,
+        "expected": -4
+      }
+    }
+  },
+  "gate": {
+    "B_bound_holds_tight": true,
+    "C_kerIM_mandatory": true,
+    "D_depth_sample_complexity": true
+  },
+  "CONFIRM": true,
+  "note": "Verifies the keystone Mandatory Abstention Theorem (Route D). B: a calibrated predictor must abstain >= 1-2alpha-TV. C: ker I_M (target-changing) => TV=0 => mandatory abstention >= 1-2alpha (the correct form of abstention=ker I_M, NOT set identity). D: causal depth ell is a sample-complexity exponent, n_min ~ eps^{-2ell}. Earns the central claim: knowing what you cannot see MUST cost answer-rate."
+}

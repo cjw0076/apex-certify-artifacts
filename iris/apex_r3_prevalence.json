@@ -1,0 +1,35 @@
+{
+  "artifact": "APEX_r3_prevalence_gemmascope",
+  "repo": "google/gemma-scope-2b-pt-res",
+  "layer": 12,
+  "width": "width_16k",
+  "l0s": [
+    22,
+    41,
+    82
+  ],
+  "n_features": 16384,
+  "match_threshold": 0.7,
+  "survival_base_rate": 0.7559814453125,
+  "primary_label": "cross-width (16k->65k, independent)",
+  "auc_identifiability_MCS": 0.7434495242938763,
+  "auc_same_width_label": 0.8220110971590474,
+  "auc_intrinsic": {
+    "dec_norm": 0.4959983826888416,
+    "enc_norm": 0.5714676226374127,
+    "neg_threshold": 0.38091233974810756,
+    "b_enc": 0.43818461790236307
+  },
+  "best_intrinsic": [
+    "neg_threshold",
+    0.6190876602518924
+  ],
+  "auc_logistic_intrinsic": 0.6325654051809235,
+  "auc_null": 0.50076629021761,
+  "margin_over_intrinsic": 0.11088411911295282,
+  "auc_commonness_equalinfo": 0.5086324346575032,
+  "margin_over_equalinfo": 0.23481708963637316,
+  "PREVALENCE_PASS": true,
+  "caveat": "signal MCS(A->B) and label MCS(A->C) share the MCS metric (partly autocorrelative); the honest test is the margin over the EQUAL-INFORMATION commonness control MCS(A->random), not over the information-denied intrinsic baselines.",
+  "verdict": "PASS: cross-SAE identifiability predicts feature survival (AUC 0.743) above the EQUAL-INFORMATION direction-commonness control MCS(A->random) (0.509, margin 0.235) and the info-denied intrinsic baseline (0.633) \u2014 so survival is genuine cross-SAE identifiability, not direction-commonness or feature magnitude. The non-quantum real-data co-pass holds."
+}

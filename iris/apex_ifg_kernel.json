@@ -1,0 +1,32 @@
+{
+  "artifact": "IFG_kernel",
+  "results": {
+    "n1": {
+      "n": 1,
+      "d": 2,
+      "K": 3,
+      "complete_defect": 5.694967977388552e-16,
+      "deficient_defect": 4.3199839306544087e-16,
+      "kerM_dim": 1,
+      "defect_dim": 0,
+      "kerM_in_defect_overlap": 0.0
+    },
+    "n2": {
+      "n": 2,
+      "d": 4,
+      "K": 15,
+      "complete_defect": 1.8797122713273105e-15,
+      "deficient_defect": 1.5536298601505344e-15,
+      "kerM_dim": 9,
+      "defect_dim": 0,
+      "kerM_in_defect_overlap": 0.0
+    }
+  },
+  "gate": {
+    "K1_complete_kahler": true,
+    "K2_deficient_fails": false,
+    "K3_defect_on_kerIM": false
+  },
+  "CONFIRM": false,
+  "note": "Operational quantum geometric tensor I=G+iOmega from intervention response. Tests: complete modality -> J^2=-P (Kahler, Provost-Vallee, known); deficient modality -> J^2 != -P and the failure lives on ker I_M. If so, founder IFG complex structure and our experiment-deficiency keystone are ONE object: emergent-complex-structure incompleteness = real-vs-gauge split. d=1,2 exact, no neural nets."
+}

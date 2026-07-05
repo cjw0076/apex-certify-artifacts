@@ -1,0 +1,31 @@
+{
+  "artifact": "APEX_E2B_amortized_contract",
+  "n_worlds": 900,
+  "held_out_systems": true,
+  "alpha": 0.1,
+  "hetero": {
+    "sigma_pop": 0.23200291837699719,
+    "err_pop": 0.20500436514104464,
+    "calib_pop": 1.1316974554048023,
+    "sigma_gauge": 0.933066713577135,
+    "err_gauge": 0.7977315341049526,
+    "calib_gauge": 1.1696500309769342,
+    "calibrated_on_gauge": true
+  },
+  "ensemble": {
+    "disagree_pop": 0.06503341627399058,
+    "err_pop": 0.2048663863486791,
+    "calib_pop": 0.31744307806213173,
+    "disagree_gauge": 0.25840610733940733,
+    "err_gauge": 0.762064971294926,
+    "calib_gauge": 0.33908671448356315,
+    "overconfident_on_gauge": true
+  },
+  "E2B_CONTRACT_WORKS": true,
+  "gauge_rank_ratio": {
+    "hetero": 4.02178869173073,
+    "ensemble": 3.973435844900464,
+    "ensemble_also_ranks_gauge": true
+  },
+  "verdict": "CONTRACT WORKS (with an honest nuance): amortized over held-out systems, the heteroscedastic sigma_hat is ABSOLUTELY CALIBRATED on the gauge target (sigma/err=1.17) so it abstains there out-of-the-box. NUANCE (critic #2): the deep ensemble ALSO ranks the gauge above the identifiable target (~4.0x, vs hetero ~4.0x) \u2014 its deficit is not gauge-specific blindness but UNIFORM under-dispersion (calib 0.34 on both targets), which post-hoc conformal could rescale. So the aleatoric NLL gives calibrated abstention for free; epistemic disagreement separates the gauge by RANK and would need conformal rescaling to match \u2014 not \"blind to the gauge\"."
+}

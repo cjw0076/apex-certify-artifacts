@@ -1,0 +1,51 @@
+{
+  "artifact": "causal_depth_spectrum",
+  "toy3d": {
+    "spectrum": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "ranks": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "ker_dims": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "reads": "x1@depth0, x2@depth1, x3@depth2(commutator [A,B]=E13)"
+  },
+  "qubit_bloch": {
+    "spectrum": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "ranks": [
+      1,
+      3,
+      3,
+      3
+    ],
+    "ker_dims": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "reads": "rz@depth0; rx,ry open@depth1 (causal latent = ker I_M, not gauge); g never opens (true gauge, ker persists)"
+  },
+  "gate": {
+    "D1_toy_x3_at_depth2": true,
+    "D2_bloch_staircase_and_gauge": true
+  },
+  "CONFIRM": true,
+  "note": "Causal-depth spectrum (r0,r1,r2,...) = rank staircase of the depth-L observability Gramian. Operationalizes \"dimension = intervention depth\" and refines the keystone: the depth-0 blind fiber ker I_M splits into CAUSAL LATENT (opens at depth>=1 via intervention/commutator) vs true GAUGE (never opens). The qubit case shows Z-only modality blinds rx,ry at depth 0 but a single rotation (depth 1) opens them, while a decoupled coordinate stays gauge at all depths."
+}

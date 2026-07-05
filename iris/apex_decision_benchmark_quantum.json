@@ -1,0 +1,67 @@
+{
+  "artifact": "APEX_decision_benchmark_QUANTUM",
+  "domain": "Leggett-Garg qubit (K3 temporal witness)",
+  "note": "real-physics decisive intervention: single-shot blind to K3; 3-time sequential resolves; non-invasive Pi = Gauge",
+  "pop_mean_K3": -0.08333333333333319,
+  "regime_mix": [
+    "Known",
+    "Resolvable",
+    "Gauge"
+  ],
+  "sweep": [
+    {
+      "C_wrong": 3.0,
+      "mean_cost": {
+        "APEX": 0.4333333333333332,
+        "AlwaysAnswer": 1.84,
+        "ConformalAbstain": 0.6666666666666666,
+        "NaiveProber": 0.533333333333335
+      },
+      "winner": "APEX"
+    },
+    {
+      "C_wrong": 10.0,
+      "mean_cost": {
+        "APEX": 0.4333333333333332,
+        "AlwaysAnswer": 6.133333333333334,
+        "ConformalAbstain": 0.6666666666666666,
+        "NaiveProber": 0.533333333333335
+      },
+      "winner": "APEX"
+    },
+    {
+      "C_wrong": 30.0,
+      "mean_cost": {
+        "APEX": 0.4333333333333332,
+        "AlwaysAnswer": 18.4,
+        "ConformalAbstain": 0.6666666666666666,
+        "NaiveProber": 0.533333333333335
+      },
+      "winner": "APEX"
+    }
+  ],
+  "apex_wins_of_3": 3,
+  "per_regime_cost_at_Cwrong10": {
+    "APEX": {
+      "Known": 0.0,
+      "Resolvable": 0.29999999999999954,
+      "Gauge": 1.0
+    },
+    "AlwaysAnswer": {
+      "Known": 0.0,
+      "Resolvable": 9.133333333333333,
+      "Gauge": 9.266666666666667
+    },
+    "ConformalAbstain": {
+      "Known": 0.0,
+      "Resolvable": 1.0,
+      "Gauge": 1.0
+    },
+    "NaiveProber": {
+      "Known": 0.0,
+      "Resolvable": 0.29999999999999954,
+      "Gauge": 1.3000000000000027
+    }
+  },
+  "verdict": "APEX DOMINATES in a REAL physics domain with a GENUINE decisive intervention (3/3): where the controlled toy was by-construction and the SAE task lacked a decisive probe, the Leggett-Garg qubit physically has one (the sequential protocol resolves the temporal K3 that single-shot cannot). APEX resolves Resolvable (beats ConformalAbstain) and abstains Gauge without wasting the protocol (beats NaiveProber). Confirms the CONDITIONAL claim empirically: APEX wins exactly where a cheap decisive resolving intervention exists, and here that condition is a physical fact."
+}

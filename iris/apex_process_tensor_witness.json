@@ -1,0 +1,59 @@
+{
+  "artifact": "APEX_process_tensor_witness",
+  "g": 1.1,
+  "delta": 1.0471975511965976,
+  "p": 0.03,
+  "negativity_quantum_nonmarkovian": 0.011550022390088156,
+  "negativity_markovian": 7.978300949356571e-17,
+  "negativity_dephased_memory": 0.0,
+  "truncation_negativity_vs_rank": {
+    "1": 0.04476721623935615,
+    "2": 0.016517856299509817,
+    "3": 0.013122322516533627,
+    "4": 0.011634580145463239,
+    "6": 0.0115604895196066,
+    "8": 0.011550022390088177
+  },
+  "min_rank_keeping_50pct": 1,
+  "full_choi_rank": 8,
+  "memory_coupling_sweep": {
+    "0.0": {
+      "quantum": 7.978300949356571e-17,
+      "markovian": 7.978300949356571e-17,
+      "dephased": 1.076417537684634e-16
+    },
+    "0.8": {
+      "quantum": 0.004175554876722644,
+      "markovian": 7.978300949356571e-17,
+      "dephased": 0.0
+    },
+    "1.2": {
+      "quantum": 0.014929075807273484,
+      "markovian": 7.978300949356571e-17,
+      "dephased": 0.0
+    },
+    "1.571": {
+      "quantum": 0.031443865108104485,
+      "markovian": 7.978300949356571e-17,
+      "dephased": 0.0
+    },
+    "2.0": {
+      "quantum": 0.056396490375272224,
+      "markovian": 7.978300949356571e-17,
+      "dephased": 0.0
+    },
+    "2.5": {
+      "quantum": 0.08326149704934024,
+      "markovian": 7.978300949356571e-17,
+      "dephased": 0.0
+    }
+  },
+  "gate": {
+    "W1_quantum_temporal_entanglement": false,
+    "W2_markovian_zero": true,
+    "W3_dephased_zero": true
+  },
+  "CONFIRM": false,
+  "verdict": "PARTIAL_or_FAIL",
+  "note": "CORRECT multi-time back-action witness = temporal entanglement (negativity) of the 1-slot process-tensor Choi of a system+memory qubit. Captures NON-MARKOVIANITY that a single-time marginal cannot (resolving the multi-qubit single-marginal collapse). Markovian (g=0) and classical-memory (dephased) both give ~0 = PPT/separable. (3) truncation: negativity vs retained Choi rank answers the open crux empirically."
+}

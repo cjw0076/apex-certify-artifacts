@@ -1,0 +1,34 @@
+{
+  "artifact": "APEX_premise_check",
+  "cases": [
+    {
+      "n": 2,
+      "label": "GHZ_2",
+      "Z_match_classical_TV": 0.0,
+      "X_TV_classical_vs_truth": 0.49999999999999967,
+      "X_TV_ablated_vs_truth": 0.49999999999999967,
+      "X_TV_coherent_vs_truth": 0.0,
+      "classical_floor_equals_ablation": true
+    },
+    {
+      "n": 3,
+      "label": "GHZ_3",
+      "Z_match_classical_TV": 0.0,
+      "X_TV_classical_vs_truth": 0.49999999999999967,
+      "X_TV_ablated_vs_truth": 0.49999999999999967,
+      "X_TV_coherent_vs_truth": 0.0,
+      "classical_floor_equals_ablation": true
+    },
+    {
+      "n": 4,
+      "label": "GHZ_4",
+      "Z_match_classical_TV": 0.0,
+      "X_TV_classical_vs_truth": 0.49999999999999956,
+      "X_TV_ablated_vs_truth": 0.49999999999999956,
+      "X_TV_coherent_vs_truth": 0.0,
+      "classical_floor_equals_ablation": true
+    }
+  ],
+  "ALL_PASS": true,
+  "verdict": "PREMISE_REAL: a diagonal (classical) model matches the Z-basis exactly yet structurally fails the X-basis (TV bounded away from 0), identical to the coherence-ablated quantum target \u2014 so off-diagonal coherence is provably load-bearing on the complementary basis. The discriminating task is real; discrete-quantum-diffusion build is justified (REFRAME\u2192GO confirmed cheaply)."
+}

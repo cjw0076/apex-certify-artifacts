@@ -1,0 +1,11 @@
+{
+  "artifact": "sheaf_obstruction_identity",
+  "ghz_has_global_section": false,
+  "noncontextual_has_global_section": true,
+  "gate": {
+    "O1_ghz_contextual_no_section": true,
+    "O2_control_has_section": true
+  },
+  "CONFIRM": true,
+  "note": "Sheaf-theoretic contextuality (Abramsky-Brandenburger) on the GHZ/Mermin scenario: GHZ empirical model has NO global section (obstruction != 0 = contextual = Mermin 4>2); a non-contextual control HAS a global section. HONEST SCOPE (critic-corrected): this shows the three tracks (keystone Thm C deficiency, sheaf contextuality, DescentNet obstruction) COINCIDE ON THIS ONE SCENARIO (GHZ) \u2014 a shared skeleton + one witness, NOT a proven identity of the objects in general. Exact LP, no neural nets. The records-based decision-grade version of this detector lives in apex_gluing_obstruction.py (wired into certify())."
+}

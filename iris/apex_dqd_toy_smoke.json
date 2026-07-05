@@ -1,0 +1,29 @@
+{
+  "artifact": "APEX_dqd_toy",
+  "n": 3,
+  "T": 6,
+  "steps": 60,
+  "smoke": true,
+  "quantum": {
+    "z": 0.9741028358331758,
+    "x": 0.979982350188109,
+    "mermin": 3.172080871256025,
+    "mermin_abl": 0.0,
+    "x_abl": 0.8192206031160838
+  },
+  "classical_bestcase_diagonal": {
+    "z": 0.9997763393611604,
+    "x": 0.8192206031160838,
+    "mermin": 0.0
+  },
+  "gate": {
+    "Q1_quantum_mermin_ge_3": true,
+    "Q2_ablation_kills": true,
+    "Q3_quantum_bases_ok": true,
+    "Q4_classical_gap_is_complementary": false
+  },
+  "PASS": false,
+  "KILL": false,
+  "verdict": "PARTIAL",
+  "note": "step-1 discrete quantum diffusion: LEARNED CPTP reverse. Skeptic-proof gate = single-object Mermin violation (LHV bound 2) that best-case diagonal/D3PM cannot reach (=0), killed by coherence-ablation. NO measurement back-action (step-2). NO per-basis refit (single learned object across incompatible bases)."
+}

@@ -1,0 +1,89 @@
+{
+  "artifact": "APEX_pt_representation_truncation",
+  "g": 1.4,
+  "delta": 1.0471975511965976,
+  "p": 0.02,
+  "n": 5,
+  "memory_cut": "{o1,i1}|{o2,i2,o3}",
+  "full_bond": 16,
+  "negativity_full": 0.3532170087134202,
+  "negativity_markovian": 0.48500000000000026,
+  "raw_mpo_truncation": {
+    "1": {
+      "neg": 0.0,
+      "min_eig": 5.741820205256758e-05
+    },
+    "2": {
+      "neg": 0.010513576131765175,
+      "min_eig": -0.0065846726684370615
+    },
+    "3": {
+      "neg": 0.1292980353899161,
+      "min_eig": -0.07032117064754016
+    },
+    "4": {
+      "neg": 0.2495524275807405,
+      "min_eig": -0.04613681468355164
+    },
+    "6": {
+      "neg": 0.3335956442300896,
+      "min_eig": -0.04586763335144438
+    },
+    "8": {
+      "neg": 0.3339245918319456,
+      "min_eig": -0.01733609025524543
+    },
+    "12": {
+      "neg": 0.3428933729943949,
+      "min_eig": -0.006123107555924639
+    },
+    "16": {
+      "neg": 0.3532170087134203,
+      "min_eig": 2.8244769162436e-06
+    }
+  },
+  "lpdo_truncation": {
+    "1": {
+      "neg": 0.0,
+      "min_eig": 5.7418202052551466e-05
+    },
+    "2": {
+      "neg": 0.0009847818939142427,
+      "min_eig": -1.4742682107707007e-17
+    },
+    "3": {
+      "neg": 0.05602961042276089,
+      "min_eig": -3.2925165865520357e-17
+    },
+    "4": {
+      "neg": 0.20856918135523822,
+      "min_eig": -3.651425735123264e-17
+    },
+    "6": {
+      "neg": 0.27777716262330165,
+      "min_eig": -6.288199343734791e-17
+    },
+    "8": {
+      "neg": 0.30164835079106644,
+      "min_eig": -4.3914118597166155e-17
+    },
+    "12": {
+      "neg": 0.3307370957044317,
+      "min_eig": -3.981037287283515e-17
+    },
+    "16": {
+      "neg": 0.35321700871342027,
+      "min_eig": 2.824476916247435e-06
+    }
+  },
+  "raw_breaks_positivity": true,
+  "lpdo_stays_psd": true,
+  "min_chi_lpdo_keeps_50pct": 4,
+  "gate": {
+    "S1_construction_valid": false,
+    "S2_raw_breaks_psd": true,
+    "S3_lpdo_psd_ok": true
+  },
+  "verdict": "PARTIAL",
+  "note": "REAL (MPO bond-dimension) truncation of the memory line of a k=2 process tensor. RAW operator-Schmidt (MPO) truncation breaks positivity (literature claim) -> witness on it invalid; LPDO-style PSD-restored truncation stays a valid state. Reports the temporal (non-Markovianity) witness value vs memory bond chi for both. Directly answers the Pillar-A open crux: how much memory bond preserves the witness, and that positivity must be enforced for the truncated witness to be meaningful."
+}

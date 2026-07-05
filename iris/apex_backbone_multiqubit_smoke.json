@@ -1,0 +1,57 @@
+{
+  "artifact": "APEX_backbone_multiqubit",
+  "S": 20000,
+  "delta": 1.0471975511965976,
+  "p": 0.06,
+  "J": 0.4,
+  "nsteps": 6,
+  "steps": 250,
+  "smoke": true,
+  "results": {
+    "2": {
+      "n": 2,
+      "d": 4,
+      "n_informative_paulis": 9,
+      "n_full_paulis": 15,
+      "n_deficient_paulis": 3,
+      "informative": {
+        "k3": 0.32066723058956714,
+        "nsit2": 0.02359909840953095,
+        "info": {
+          "times": [
+            1,
+            2,
+            3
+          ],
+          "gap": 1,
+          "C": [
+            0.16169173637952405,
+            0.13020850854390115,
+            -0.02876698566614197
+          ]
+        }
+      },
+      "deficient": {
+        "k3": 0.6746947835392172,
+        "nsit2": 0.012797781556793897,
+        "info": {
+          "times": [
+            0,
+            1,
+            2
+          ],
+          "gap": 1,
+          "C": [
+            0.3180878119726067,
+            0.38701342294523944,
+            0.030406451378629018
+          ]
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "2": "ABSTAIN_ONLY"
+  },
+  "note": "multi-qubit scale of the back-action witness with INCOMPLETE Pauli-tomography records. Informative modality is a strict subset of the 4^n-1 Paulis (biased even at infinite shots -> not oracle, closing the single-qubit caveat). T1: back-action (K3>1,NSIT>0) survives the incomplete informative modality; T2: diagonal-deficient modality abstains (coherence in ker I_M). Q=Z_1 (single-qubit-precession-driven); entangled state + incomplete multi-qubit modality + growing d are the multi-qubit content. Intrinsically-entangled temporal witness = next step."
+}

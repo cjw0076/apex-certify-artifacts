@@ -1,0 +1,72 @@
+{
+  "artifact": "IFG_mixed_kernel",
+  "results": {
+    "n1": {
+      "0.0": {
+        "kappa": 1.0,
+        "purity": 0.9999999999999993
+      },
+      "0.1": {
+        "kappa": 0.81,
+        "purity": 0.9049999999999997
+      },
+      "0.2": {
+        "kappa": 0.6399999999999998,
+        "purity": 0.8199999999999996
+      },
+      "0.3": {
+        "kappa": 0.4899999999999997,
+        "purity": 0.7449999999999997
+      },
+      "0.5": {
+        "kappa": 0.24999999999999992,
+        "purity": 0.6249999999999998
+      },
+      "0.7": {
+        "kappa": 0.08999999999999998,
+        "purity": 0.5449999999999998
+      },
+      "0.9": {
+        "kappa": 0.01,
+        "purity": 0.505
+      }
+    },
+    "n2": {
+      "0.0": {
+        "kappa": 0.6923076923076923,
+        "purity": 0.9999999999999996
+      },
+      "0.1": {
+        "kappa": 0.6213509482207544,
+        "purity": 0.8574999999999995
+      },
+      "0.2": {
+        "kappa": 0.5470085470085468,
+        "purity": 0.7299999999999998
+      },
+      "0.3": {
+        "kappa": 0.4695235560287462,
+        "purity": 0.6174999999999997
+      },
+      "0.5": {
+        "kappa": 0.3076923076923075,
+        "purity": 0.43749999999999983
+      },
+      "0.7": {
+        "kappa": 0.1474738279472007,
+        "purity": 0.31749999999999995
+      },
+      "0.9": {
+        "kappa": 0.022886204704386525,
+        "purity": 0.2575
+      }
+    }
+  },
+  "gate": {
+    "M1_pure_kahler": true,
+    "M2_monotone_degrade": true,
+    "M3_mixed_breaks": true
+  },
+  "CONFIRM": true,
+  "note": "kappa = w^2/det(G) = Kahler compatibility of the operational quantum geometric tensor (QFI metric + mean Uhlmann curvature) for 2 independent generators. kappa=1 means the emergent complex structure J^2=-I holds (pure-state Kahler, known); kappa<1 means it DEGRADES. Genuinely-new IFG regime: open/mixed states. If kappa drops with mixedness, the complex structure (QM phase geometry) is itself a resource that decoheres -- a measurable beyond the known pure-state quantum geometric tensor."
+}

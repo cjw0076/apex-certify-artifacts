@@ -1,0 +1,12 @@
+{
+  "artifact": "APEX_equal_info_falsifier",
+  "n_train": 400,
+  "n_test": 24,
+  "mlp_params": 23951,
+  "held_out_time_split": true,
+  "GL_rot_rmse": 0.0072426860091038435,
+  "equal_info_MLP_rot_rmse": 0.008806125005750077,
+  "naive_lasttick_rmse": 0.011998343281499499,
+  "structure_load_bearing": false,
+  "verdict": "STRUCTURE NOT UNIQUELY LOAD-BEARING (honest): a generic equal-information MLP matches GL given the same rotated records -> the E2 win was modality access; the coherence machinery is not a performance edge on this task. Design bet WEAKENED \u2014 report straight."
+}

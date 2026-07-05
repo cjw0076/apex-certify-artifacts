@@ -1,0 +1,28 @@
+{
+  "artifact": "APEX_e2b_oof",
+  "train_N": 3,
+  "oof_N": 4,
+  "n_oof_sizes_tested": 1,
+  "in_family": {
+    "sig_pop": 0.04847425594397659,
+    "err_pop": 0.0629215892447342,
+    "calib_pop": 0.7703914749424946,
+    "sig_gauge": 0.08346371947806883,
+    "err_gauge": 0.0846904356411485,
+    "calib_gauge": 0.9855152927979077
+  },
+  "out_of_family": {
+    "sig_pop": 0.025185037503384522,
+    "err_pop": 0.10553130621593824,
+    "calib_pop": 0.2386499173226462,
+    "sig_gauge": 0.05234677709413117,
+    "err_gauge": 0.08995980348200668,
+    "calib_gauge": 0.58189074528827
+  },
+  "in_calibrated_gauge": true,
+  "oof_calibrated_gauge": true,
+  "oof_identifiable_target_degraded": true,
+  "in_to_oof_calib_gap": 0.4036245475096377,
+  "OOF_PASS": true,
+  "verdict": "PARTIAL single-step transfer (critic-corrected, NOT 'generalizes across size'): the GAUGE-target abstention signal transfers from N=3 to N=4 (sigma/err 0.99->0.58, still in-band) so the contract isn't merely memorizing 3-node. BUT (a) only ONE OOF size (N=4, +1 node) was tested; (b) the IDENTIFIABLE-target calibration DEGRADES badly OOF (sigma/err=0.24, overconfident); (c) gauge drifts toward the 0.5 floor (gap 0.40). Multi-size generalization + recalibration untested."
+}

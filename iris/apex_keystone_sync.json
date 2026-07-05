@@ -1,0 +1,38 @@
+{
+  "artifact": "keystone_sync_local_to_global",
+  "Q1": {
+    "blind_dim": 0,
+    "holonomy": 5.431660485715136e-15
+  },
+  "Q2": {
+    "blind_dim": 0,
+    "holonomy": 0.6713171133426188
+  },
+  "Q3": {
+    "blind_dim": 1,
+    "holonomy": 3.2406343207394936e-15,
+    "cross_component_blind": true,
+    "same_component_answerable": true
+  },
+  "Q4": {
+    "blind_dim": 1,
+    "holonomy": 0.7505553499465132
+  },
+  "next_measurement": {
+    "blind_dim_after_bridge": 0,
+    "blind_dim_before": 1,
+    "holonomy_after_remeasure": 5.431660485715136e-15,
+    "holonomy_before": 0.6713171133426188
+  },
+  "gate": {
+    "Q1": true,
+    "Q2": true,
+    "Q3": true,
+    "Q4": true,
+    "SEP": true,
+    "NEXT_rank": true,
+    "NEXT_obst": true
+  },
+  "CONFIRM": true,
+  "note": "Corrected keystone on U(1) synchronization: two independent ignorances -- LOCAL gauge-removed blind space B_M=ker L/span(1) (rank/disconnection) and GLOBAL holonomy [omega] (corrupted loop closure). Global answerability = O_loc=0 AND [omega]=0. The four regimes dissociate them; e_rank reduces B_M, e_obst reduces [omega]. This is the local-to-global exact-sequence form of \"abstention\", replacing the type-wrong \"abstention=ker I_M\": abstain_q iff dq|(ker I_M/gauge)!=0 OR [omega_q]!=0. APEX QFI kernel = local face; DescentNet obstruction = global face; NOT identical."
+}

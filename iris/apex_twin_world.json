@@ -1,0 +1,41 @@
+{
+  "artifact": "twin_world_game",
+  "eps": 0.3,
+  "r_z_twin": {
+    "split_depth": 0,
+    "js_by_depth": {
+      "0": 0.05067183698556589,
+      "1": 0.05067183698556589,
+      "2": 0.05067183698556589,
+      "3": 0.05067183698556589
+    },
+    "verdict": "REAL ell=0"
+  },
+  "r_x_twin": {
+    "split_depth": 1,
+    "js_by_depth": {
+      "0": 0.0,
+      "1": 0.04777468784305801,
+      "2": 0.04777468784305801,
+      "3": 0.047774687843058036
+    },
+    "verdict": "REAL latent ell=1"
+  },
+  "spectator_twin": {
+    "split_depth": null,
+    "js_by_depth": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 4.4408920985006264e-17
+    },
+    "verdict": "GAUGE never splits"
+  },
+  "gate": {
+    "T1_rz_depth0": true,
+    "T2_rx_depth1": true,
+    "T3_spectator_gauge": true
+  },
+  "CONFIRM": true,
+  "note": "Constructive reality criterion: REAL iff some intervention word splits the twins; GAUGE iff none ever does; minimal splitting word length = causal depth. r_z splits at depth 0, r_x (coherence, Z-blind) splits at depth 1 after a rotation, spectator never splits (gauge). Operational Axiom-0 (\"real resists reframing\") via Born responses + JS divergence. Exact, no neural nets."
+}

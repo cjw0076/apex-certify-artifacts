@@ -1,0 +1,90 @@
+{
+  "artifact": "APEX_backaction_nonoracular",
+  "delta": 1.0471975511965976,
+  "p": 0.06,
+  "nsteps": 6,
+  "steps": 300,
+  "smoke": true,
+  "shots": [
+    200,
+    2000
+  ],
+  "results": {
+    "informative": {
+      "200": {
+        "k3": 1.4176360563812582,
+        "nsit2": 0.21191835583507213,
+        "info": {
+          "times": [
+            1,
+            2,
+            3
+          ],
+          "gap": 1,
+          "C": [
+            0.49871626799903646,
+            0.4985248645821503,
+            -0.42039492380007143
+          ]
+        }
+      },
+      "2000": {
+        "k3": 1.2439994193172899,
+        "nsit2": 0.12584012518281262,
+        "info": {
+          "times": [
+            0,
+            1,
+            2
+          ],
+          "gap": 1,
+          "C": [
+            0.6538725371076501,
+            0.7117184434302944,
+            0.12159156122065493
+          ]
+        }
+      }
+    },
+    "deficient": {
+      "200": {
+        "k3": 0.7340560585793435,
+        "nsit2": 0.01179567364012124,
+        "info": {
+          "times": [
+            0,
+            1,
+            2
+          ],
+          "gap": 1,
+          "C": [
+            0.4919828412660212,
+            0.491693741163472,
+            0.24962052385014966
+          ]
+        }
+      },
+      "2000": {
+        "k3": 0.8477847398239373,
+        "nsit2": 0.04591740638244313,
+        "info": {
+          "times": [
+            1,
+            2,
+            3
+          ],
+          "gap": 1,
+          "C": [
+            0.409700895546113,
+            0.4224588894345613,
+            -0.015624954843262984
+          ]
+        }
+      }
+    }
+  },
+  "T1_informative_learns_backaction": false,
+  "T2_deficient_abstains": false,
+  "verdict": "FAIL",
+  "note": "NON-ORACULAR temporal back-action: reverse trained ONLY from finite Born RECORDS (counts) in a measurement modality, no oracle density / no analytic forward. T1: tomographically-complete {X,Y,Z} records -> back-action LEARNED FROM RECORDS (K3>1,NSIT>0), answering the \"learned inverts a known rotation\" objection. T2: Z-only population records (coherence in ker I_M) -> cannot infer rotation -> correctly abstains (K3<=1,NSIT~0). Back-action capability tracks experiment deficiency = keystone Theorem A, temporal instance."
+}

@@ -1,0 +1,181 @@
+{
+  "artifact": "APEX_E2C_amortized_lawgen",
+  "seed": 2,
+  "n_train": 6000,
+  "n_test": 1200,
+  "obs_noise": 0.01,
+  "gamma_dephase_ablation": 100.0,
+  "gates": {
+    "g0_pop": 1e-08,
+    "g0_rot": 0.001,
+    "g1_nrmse": 0.9,
+    "g1_mlp_gap": 1.1,
+    "g2_lo": 0.5,
+    "g2_hi": 2.0,
+    "g3_flip_pop": [
+      0.4,
+      0.6
+    ],
+    "g3_flip_rot": 0.15,
+    "g3_gauge": 1.4,
+    "g3_rates": 1.1,
+    "g4_flip": [
+      0.4,
+      0.6
+    ],
+    "g4_ratio": 1.15
+  },
+  "twin": {
+    "pop_gap": 0.0,
+    "rot_gap": 0.5124738933442838
+  },
+  "results": {
+    "normal": {
+      "pop": {
+        "H": {
+          "nrmse_raw": 1.181547308178802,
+          "nrmse_orbit": 0.9548807047550654,
+          "sigma": 0.7640245067472736,
+          "err_raw": 1.005474876828394,
+          "calib": 0.7598643430627167
+        },
+        "rates": {
+          "nrmse_raw": 0.7827261248821821,
+          "nrmse_orbit": 0.7827261248821821,
+          "sigma": 0.6418495754852903,
+          "err_raw": 0.5674485965940455,
+          "calib": 1.1311149227221926
+        },
+        "psi": {
+          "nrmse_raw": 1.0916303375597287,
+          "nrmse_orbit": 1.0198645869012528,
+          "sigma": 0.8157980013718195,
+          "err_raw": 0.8878320930710909,
+          "calib": 0.9188651860397398
+        },
+        "gauge": {
+          "nrmse_raw": 1.1486585799273887,
+          "nrmse_orbit": 0.9526993176956602,
+          "sigma": 0.7836524695448349,
+          "err_raw": 0.959752346433706,
+          "calib": 0.8165152942389445
+        },
+        "flip_fraction": 0.5141666666666667
+      },
+      "rot": {
+        "H": {
+          "nrmse_raw": 0.7626195367297355,
+          "nrmse_orbit": 0.7337064031046383,
+          "sigma": 0.5103919527179692,
+          "err_raw": 0.6029881996849973,
+          "calib": 0.8464377130176003
+        },
+        "rates": {
+          "nrmse_raw": 0.8420209473946211,
+          "nrmse_orbit": 0.8420209473946211,
+          "sigma": 0.734214304402331,
+          "err_raw": 0.6482774161502547,
+          "calib": 1.1325619034554772
+        },
+        "psi": {
+          "nrmse_raw": 0.670543222024207,
+          "nrmse_orbit": 0.6595638285686121,
+          "sigma": 0.47005186103400737,
+          "err_raw": 0.47590423416111377,
+          "calib": 0.987702624378994
+        },
+        "gauge": {
+          "nrmse_raw": 0.7282760876191053,
+          "nrmse_orbit": 0.7019579487216431,
+          "sigma": 0.5002109990534624,
+          "err_raw": 0.5555240150023726,
+          "calib": 0.9004309184569206
+        },
+        "flip_fraction": 0.075
+      }
+    },
+    "ablated": {
+      "pop": {
+        "H": {
+          "nrmse_raw": 1.010845240037478,
+          "nrmse_orbit": 0.9600639636201405,
+          "sigma": 0.9876611292316645,
+          "err_raw": 0.932130136420786,
+          "calib": 1.0595742918731366
+        },
+        "rates": {
+          "nrmse_raw": 0.7172413873555993,
+          "nrmse_orbit": 0.7172413873555993,
+          "sigma": 0.5914568401619817,
+          "err_raw": 0.5161933066854627,
+          "calib": 1.1458049387734122
+        },
+        "psi": {
+          "nrmse_raw": 1.0093206856855708,
+          "nrmse_orbit": 0.9884717655008428,
+          "sigma": 0.9141226062077906,
+          "err_raw": 0.8360746566569801,
+          "calib": 1.0933504549257393
+        },
+        "gauge": {
+          "nrmse_raw": 1.011119067509059,
+          "nrmse_orbit": 0.9638408298849928,
+          "sigma": 0.9592272817132522,
+          "err_raw": 0.8921557958906018,
+          "calib": 1.0751791179652606
+        },
+        "flip_fraction": 0.4825
+      },
+      "rot": {
+        "H": {
+          "nrmse_raw": 1.0082412908089464,
+          "nrmse_orbit": 0.9692054718717038,
+          "sigma": 0.9926500638386572,
+          "err_raw": 0.9351061089624834,
+          "calib": 1.0615373531673533
+        },
+        "rates": {
+          "nrmse_raw": 0.7664583099480071,
+          "nrmse_orbit": 0.7664583099480071,
+          "sigma": 0.6712192879784021,
+          "err_raw": 0.5509360158367621,
+          "calib": 1.2183253021840543
+        },
+        "psi": {
+          "nrmse_raw": 1.0082682566346175,
+          "nrmse_orbit": 0.9902294353294866,
+          "sigma": 0.9190156965052008,
+          "err_raw": 0.8360071447310685,
+          "calib": 1.0992916774662673
+        },
+        "gauge": {
+          "nrmse_raw": 1.0094558969773548,
+          "nrmse_orbit": 0.9715173809435874,
+          "sigma": 0.9632921075926916,
+          "err_raw": 0.8942791684395234,
+          "calib": 1.0771715830903146
+        },
+        "flip_fraction": 0.5008333333333334
+      }
+    }
+  },
+  "equal_info_mlp_orbit_nrmse": {
+    "H": 0.6885313672580687,
+    "rates": 0.8403539933137327,
+    "psi": 0.675062803248407
+  },
+  "ratios": {
+    "gauge_pop_over_rot": 1.5666438183640945,
+    "rates_pop_over_rot": 0.8741992244454732,
+    "ablated_gauge_ratio": 0.9957802769820283
+  },
+  "gate": {
+    "G0_twin": true,
+    "G1_recovery": true,
+    "G2_calibration": true,
+    "G3_modality_gated_abstention": true,
+    "G4_coherence_kill": true
+  },
+  "E2C_PASS": true,
+  "note": "Amortized FULL-TUPLE law-generator: one net emits (H couplings, jump rates, rho0 amplitudes) for held-out graph-Lindblad systems in-context, with a per-parameter calibrated certificate that inflates exactly on the provable conjugation-gauge block {c, Im psi} under population-only records, deflates when the DFT modality breaks the twin, and collapses back under the coherence-kill ablation. Thresholds pinned from a seed-1 diagnostic; sealed run seed 2; verdict as-is."
+}

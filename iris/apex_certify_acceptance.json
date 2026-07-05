@@ -1,0 +1,46 @@
+{
+  "artifact": "APEX_CERTIFY_R1",
+  "verdicts": {
+    "S0": "Known",
+    "S1": "Resolvable",
+    "S2": "Resolvable",
+    "S_B": "BudgetBlocked",
+    "S_inf": "Gauge",
+    "S_O": "Obstruction",
+    "S_A": "RobustAction"
+  },
+  "expected": {
+    "S0": "Known",
+    "S1": "Resolvable",
+    "S2": "Resolvable",
+    "S_B": "BudgetBlocked",
+    "S_inf": "Gauge",
+    "S_O": "Obstruction",
+    "S_A": "RobustAction"
+  },
+  "regimes_correct": true,
+  "depth_hat": {
+    "S0": 0,
+    "S1": 1,
+    "S2": 2,
+    "S_inf": "inf"
+  },
+  "calibration_miss_rate": 0.0,
+  "shot_ratio_d2_over_d1": 3.999349381912817,
+  "active_shots": {
+    "blind_targeted": 1537,
+    "random": 3074,
+    "passive": "inf"
+  },
+  "conditions": {
+    "c1_calibration": true,
+    "c2_mandatory_abstention": true,
+    "c3_nontrivial_answer": true,
+    "c4_depth_recovery": true,
+    "c5_shot_scaling": true,
+    "c6_active_superiority": true,
+    "c7_witness_honesty": true,
+    "c8_non_oracular": true
+  },
+  "R1_PASS": true
+}
